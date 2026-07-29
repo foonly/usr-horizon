@@ -1,6 +1,12 @@
 # Changelog
 
-### 1.5.1 (2026-07-21)
+## 1.6.0 (2026-07-28)
+
+#### Features
+
+- assets: add new gear icons and update database pack (9b0eba5)
+
+### v1.5.1 (2026-07-21)
 
 #### Maintenance
 
