@@ -22,11 +22,11 @@ Hooks.once("init", async function () {
 		intimidation: "USR.SpecIntimidation",
 		leadership: "USR.SpecLeadership",
 		entertainment: "USR.SpecEntertainment",
-		diplomacy: "USR.SpecDiplomacy",
 		deception: "USR.SpecDeception",
 	};
 
 	CONFIG.usr.specializations.connect = {
+		diplomacy: "USR.SpecDiplomacy",
 		streetwise: "USR.SpecStreetwise",
 		trading: "USR.SpecTrading",
 		underworld: "USR.SpecUnderworld",
