@@ -1,6 +1,12 @@
 # Changelog
 
-## 1.6.0 (2026-07-28)
+### 1.6.1 (2026-07-29)
+
+#### Bug Fixes
+
+- horizon: move diplomacy to the connect specialization group (f481f2a)
+
+## v1.6.0 (2026-07-28)
 
 #### Features
 
