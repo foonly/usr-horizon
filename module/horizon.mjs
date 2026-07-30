@@ -97,4 +97,6 @@ Hooks.once("init", async function () {
 
 	// Update the trait max for the sci-fi setting
 	CONFIG.usr.traitMax = 6;
+	CONFIG.usr.weightFactor = 0.453592;
+	CONFIG.usr.weightUnit = "kg";
 });
