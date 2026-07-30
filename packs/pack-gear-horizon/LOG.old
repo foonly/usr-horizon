@@ -1,3 +1,5 @@
-2026/07/22-14:25:16.005921 7fcba9bff6c0 Recovering log #18
-2026/07/22-14:25:16.010327 7fcba9bff6c0 Delete type=0 #18
-2026/07/22-14:25:16.010395 7fcba9bff6c0 Delete type=3 #17
+2026/07/29-23:55:29.669442 7f0a1affd6c0 Recovering log #27
+2026/07/29-23:55:29.669618 7f0a1affd6c0 Level-0 table #29: started
+2026/07/29-23:55:29.670704 7f0a1affd6c0 Level-0 table #29: 2390 bytes OK
+2026/07/29-23:55:29.674479 7f0a1affd6c0 Delete type=0 #27
+2026/07/29-23:55:29.674534 7f0a1affd6c0 Delete type=3 #26
