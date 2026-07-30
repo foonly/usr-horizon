@@ -1,6 +1,16 @@
 # Changelog
 
-### 1.6.1 (2026-07-29)
+## 1.7.0 (2026-07-30)
+
+#### Features
+
+- config: add weight conversion factors for sci-fi setting (850e957)
+
+#### Maintenance
+
+- assets: update horizon gear pack and add images (adbe05a)
+
+### v1.6.1 (2026-07-29)
 
 #### Bug Fixes
 
