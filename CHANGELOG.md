@@ -1,6 +1,12 @@
 # Changelog
 
-## 1.7.0 (2026-07-30)
+### 1.7.1 (2026-08-10)
+
+#### Bug Fixes
+
+- data: update horizon gear pack database files (30596bf)
+
+## v1.7.0 (2026-07-30)
 
 #### Features
 
