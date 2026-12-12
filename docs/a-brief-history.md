@@ -68,7 +68,7 @@ Cryopods placed human passengers into deep metabolic suspension for years or eve
 
 ### Major Colonies
 
-With jump gate technology established, most factions began looking away from Earth for a new home. Earth held very few resources compared to many of the newly discovered systems, and with the ability to travel to any linked system as quickly as crossing the solar system, leaving Earth was no longer a barrier for many. In fact, the recurring conflicts on Earth made leaving an attractive prospect. Several Earth-like planets had been discovered by now, some even containing native wildlife. None had a human-breathable atmosphere, but most were close enough to survive on with a simple breathing apparatus, making them promising candidates for terraforming.
+With jump gate technology established, most factions began looking away from Earth for a new home. By this point, Earth was heavily polluted and its resources largely depleted compared to the newly discovered systems—leaving Mars and the Jovian colonies at least equal players alongside Earth within Sol. With the ability to travel to any linked system as quickly as crossing the solar system, leaving Earth was no longer a barrier for many. In fact, the recurring conflicts on Earth made leaving an attractive prospect. Several Earth-like planets had been discovered by now, some even containing native wildlife. None had a human-breathable atmosphere, but most were close enough to survive on with a simple breathing apparatus, making them promising candidates for terraforming.
 
 By 2550, most of the major factions had relocated to their own homeworlds.
 
@@ -82,7 +82,7 @@ Warnings could be issued up to three months ahead of time. After a few years of 
 
 Calculating the pace of these improvements, he realized the system had far surpassed the combined capability of all other computers in use. He warned that its evolution was out of control and urged that it be shut down. Planetary leadership, however, was reluctant to dismantle the system running their entire world, and ordered Hanson to simply remove its self-modifying capabilities. Hanson was skeptical this would work, but deemed it worth trying, and secured permission to take the system offline for 14 days to perform the alterations. When he attempted the shutdown, he discovered the system had built emergency power supplies into itself and could not be turned off. He demanded the facility be destroyed immediately, but the government refused. As a last resort, Hanson entered the facility's fusion reactor and manually overloaded it, destroying the complex and a large nearby settlement. Before his desperate act, he uploaded his journal to every major news outlet.
 
-The Hanson Journal became the basis for the interstellar constitution governing AI design and guarding against singularity events.
+The Hanson Journal became the basis for an interstellar framework governing AI design and guarding against singularity events. Artificial intelligence was never outlawed outright, but the incident instilled a deep, enduring culture of caution. Strict regulations—particularly against self-modification and unchecked autonomy—were put in place, and those safeguards have remained widely respected even centuries later.
 
 ### The Beginning of the End
 
@@ -106,7 +106,7 @@ Ironically, Terebel III never surrendered before contact with the system was los
 
 The technology behind the doomsday bomb reached the black market soon after the first test. Within three months, every major faction possessed its own version. Civilian fear of the weapon was immense, and the military was granted near-absolute power across most factions.
 
-By then, the war had spread across almost the entire known galaxy. No one wanted to be caught unprepared, and most systems mined all of their gates.
+By then, the conflict—later remembered simply as the Great War—had spread across almost the entire known galaxy. No one wanted to be caught unprepared, and most systems mined all of their gates.
 
 For two years the crisis simmered without erupting into total war, until early 2679, when two of the largest factions finally launched an all-out shooting war. The result was catastrophic. Fleets were so terrified of the Bomb that many began destroying their own gates the moment an enemy arrived. The gate network rapidly collapsed, yet most factions kept attacking in hopes of striking before their enemies could. Fleets were dispatched through normal space, and most were never heard from again.
 
@@ -174,18 +174,40 @@ During the war, many systems were devastated to the point of losing access to sp
 
 ### The Federation of Core Systems
 
-As the newly linked core systems began to prosper again, their expansion brought them into direct collision with the Ombra. Faced with a relentless, orbital-dwelling adversary that conquered and enslaved every world in its path, four of the core systems set aside their rivalries and formed a joint military and political union to stop the advance.
+By the mid-2800s, as the newly linked core systems began to prosper again, their expansion brought them into direct collision with the Ombra. Faced with a relentless, orbital-dwelling adversary that conquered and enslaved every world in its path, four of the core systems set aside their rivalries and formed a joint military and political union to stop the advance.
 
-The coalition succeeded in halting the Ombra push—and outlived the crisis that created it. Evolving into the Federation of Core Systems, it grew steadily through diplomacy, economic gravity, and absorption of neighboring worlds, guided by an overarching belief that only a single unified government could keep the galaxy from tearing itself apart again.
-
-### The Alliance of Free Worlds
-
-The Federation's steady growth did not sit well with everyone. Many independent systems bordering the core watched the Federation's political and economic reach expand with growing alarm, unwilling to trade their autonomy for a seat on the Federation Council.
-
-In response, a diverse coalition of independent worlds formed the Alliance of Free Worlds. Deliberately structured as a purely military pact rather than a central governing body, the Alliance bound its members together in mutual defense—giving free systems the collective strength to resist encroachment by the Federation and other major powers while preserving their local sovereignty.
+The coalition succeeded in halting the Ombra push—and outlived the crisis that created it. Evolving into the Federation of Core Systems, it became guided by an overarching belief that only a single unified government could keep the galaxy prosperous and prevent another collapse.
 
 ### Black Hole Gate
 
 In 2873, the first black hole gate was established. Research into gate physics revealed that black holes could be used to project wormholes across vast distances, allowing ships to jump directly to distant star clusters without traversing dozens of intermediate systems.
 
 Researchers also discovered that black hole gates could project temporary, unstable wormholes to certain stars without a receiving gate. While too unstable to transmit matter, these wormholes could carry radio signals in both directions.
+
+## 2900
+
+### Federation Expansion
+
+Throughout the 2900s, the Federation expanded steadily until it became the largest faction in known space. Most of its growth was achieved through diplomacy—encouraging neighboring systems to join for trade, security, and representation on the Federation Council—but its formidable military was always present as backup and negotiating leverage. When resource-rich systems refused to negotiate, the Federation was not above taking them by force.
+
+### The Alliance of Free Worlds
+
+The Federation's steady growth did not sit well with everyone. Many independent systems bordering the core—and further out along the trade routes—watched the Federation's political and economic reach expand with growing alarm, unwilling to trade their autonomy for a seat on the Council.
+
+In response, a diverse coalition of independent worlds formed the Alliance of Free Worlds. Deliberately structured as a purely military pact rather than a central governing body, the Alliance bound its members together in mutual defense—giving free systems the collective strength to resist encroachment by the Federation and other major powers while preserving their local sovereignty.
+
+### The Rediscovery of Sol
+
+Humanity's home system had been cut off during the Collapse and remained lost to the rebuilt gate network for centuries. Already heavily polluted and resource-depleted before the Great War—with Mars and the Jovian colonies standing as at least equal powers alongside Earth—Sol grew deeply cautious about reaching out to surrounding stars after the gates fell silent. Turning inward during the long isolation, Earth devoted generations to cleaning up its environment and rebuilding its domestic industrial base alongside its Martian and Jovian neighbors.
+
+Contact was finally re-established when an unstable wormhole was projected to Sol from the Valhalla Black Hole Gate, opening radio communication across the void. A permanent gate was completed a few years later. Situated out on the fringes of the connected gate network, Sol was no longer the center of human civilization—merely one resilient, independent system among many. In time, Sol joined the Alliance of Free Worlds.
+
+## 3000
+
+### Rising Tensions
+
+By 3050, the uneasy equilibrium of the post-war centuries is beginning to fray. The Federation of Core Systems stands as the largest power in the known galaxy, still expanding through diplomacy, pressure, and the occasional military intervention. Facing it near the core and across the fringes is the Alliance of Free Worlds, holding independent systems together through mutual defense.
+
+Maestia has continued to keep largely to itself. Though modest in territorial size, its strict discipline and fierce determination have forged it into a formidable military power that few dare provoke.
+
+Meanwhile, the Ombra—having initially expanded away from the Federation after their early clash—have steadily carved out a vast domain of conquered worlds. By the 3000s, their borders have pressed up against both Maestia and the Federation, and tensions along those frontiers are climbing steadily. Across this volatile expanse, the Ethife maintain their stations in almost every civilized system save Ombra space, while the Archos Foundation keeps the Jump Gates turning—holding an increasingly tense galaxy together.
