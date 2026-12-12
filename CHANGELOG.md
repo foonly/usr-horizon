@@ -1,6 +1,69 @@
 # Changelog
 
-### 1.1.1 (2026-07-01)
+### 1.7.1 (2026-08-10)
+
+#### Bug Fixes
+
+- data: update horizon gear pack database files (30596bf)
+
+## v1.7.0 (2026-07-30)
+
+#### Features
+
+- config: add weight conversion factors for sci-fi setting (850e957)
+
+#### Maintenance
+
+- assets: update horizon gear pack and add images (adbe05a)
+
+### v1.6.1 (2026-07-29)
+
+#### Bug Fixes
+
+- horizon: move diplomacy to the connect specialization group (f481f2a)
+
+## v1.6.0 (2026-07-28)
+
+#### Features
+
+- assets: add new gear icons and update database pack (9b0eba5)
+
+### v1.5.1 (2026-07-21)
+
+#### Maintenance
+
+- db: update leveldb files for pack-gear-horizon (93c763e)
+
+## v1.5.0 (2026-07-20)
+
+#### Features
+
+- gear: add horizon gear compendium and assets (4416419)
+
+## v1.4.0 (2026-07-17)
+
+#### Features
+
+- config: add micro gravity specialization (58548ea)
+
+#### Documentation
+
+- federation: add ship specifications to documentation (b624ebb)
+- federation: update Vega data and add warship specifications (6f8ef5c)
+
+## v1.3.0 (2026-07-16)
+
+#### Features
+
+- trait: add driving trait and specializations (8804336)
+
+## v1.2.0 (2026-07-16)
+
+#### Features
+
+- system: update trait specializations and settings (f3631f7)
+
+### v1.1.1 (2026-07-01)
 
 #### Continuous Integration
 

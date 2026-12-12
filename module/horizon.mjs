@@ -13,6 +13,7 @@ Hooks.once("init", async function () {
 		"administer",
 		"academics",
 		"piloting",
+		"driving",
 	];
 
 	// Define specializations for the new and updated traits
@@ -21,11 +22,11 @@ Hooks.once("init", async function () {
 		intimidation: "USR.SpecIntimidation",
 		leadership: "USR.SpecLeadership",
 		entertainment: "USR.SpecEntertainment",
-		diplomacy: "USR.SpecDiplomacy",
 		deception: "USR.SpecDeception",
 	};
 
 	CONFIG.usr.specializations.connect = {
+		diplomacy: "USR.SpecDiplomacy",
 		streetwise: "USR.SpecStreetwise",
 		trading: "USR.SpecTrading",
 		underworld: "USR.SpecUnderworld",
@@ -62,6 +63,13 @@ Hooks.once("init", async function () {
 		sensors: "USR.SpecSensors",
 	};
 
+	CONFIG.usr.specializations.driving = {
+		starships: "USR.SpecWheeled",
+		atmospheric: "USR.SpecTracked",
+		astrogation: "USR.SpecHover",
+		sensors: "USR.SpecHeavy",
+	};
+
 	// Update existing ones for sci-fi context
 	CONFIG.usr.specializations.engineering = {
 		computers: "USR.SpecComputers",
@@ -75,12 +83,20 @@ Hooks.once("init", async function () {
 	CONFIG.usr.specializations.ranged = {
 		pistols: "USR.SpecPistols",
 		rifles: "USR.SpecRifles",
+		shotguns: "USR.SpecShotguns",
 		lasers: "USR.SpecLasers",
-		blasters: "USR.SpecBlasters",
-		railguns: "USR.SpecRailguns",
+		bows: "USR.SpecBows",
+		thrown: "USR.SpecThrown",
 		heavyWeapons: "USR.SpecHeavyWeapons",
 	};
 
 	CONFIG.usr.specializations.survival.hostileEnvironments =
 		"USR.SpecHostileEnvironments";
+
+	CONFIG.usr.specializations.mobility.microGravity = "USR.SpecMicroGravity";
+
+	// Update the trait max for the sci-fi setting
+	CONFIG.usr.traitMax = 6;
+	CONFIG.usr.weightFactor = 0.453592;
+	CONFIG.usr.weightUnit = "kg";
 });
