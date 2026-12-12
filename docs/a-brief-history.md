@@ -8,7 +8,7 @@ In the early 2100s, mankind started colonizing the solar system. The first city 
 
 ### The Ion Drive
 
-In 2180, Raleigh Mining Inc. started using ion drives for freighters transporting minerals from the Jupiter stations to Earth. This led to rapid development of more efficient ion drives. In 2193, Edward Miller made a breakthrough in ion drive technology, enabling accelerations up to 1G with what he called the Miller Drive.
+In 2180, Raleigh Mining Inc. started using ion drives for freighters transporting minerals from the Jupiter stations to Earth. This led to rapid development of more efficient ion drives. In 2193, Edward Miller made a major breakthrough with what he called the Miller Drive—a high-thrust, high-efficiency ion engine capable of accelerating large vessels to meaningful fractions of light speed during their burn phases. Because propellant mass remained the primary constraint, ships still burned fuel to accelerate, coasted for most of the voyage, and burned again to decelerate—but for the first time, nearby stars were within reach.
 
 ## 2200
 
@@ -40,7 +40,9 @@ Some cared about their citizens, others less so. Every faction had its own econo
 
 ### The Hollenbach Gate
 
-In 2387, a scientist named Mary Hollenbach and her team managed to build two gates near large gravity wells in the form of two solar mass 4 dwarf stars. They created an artificially controlled wormhole between the gates and sent radio signals through it. The signals appeared to travel instantaneously. The concept became known as the Hollenbach Gate, and many gates were built near viable stars to enable rapid communication between systems, reducing the one-way communication delay from 6–7 years to 15–30 minutes.
+In 2387, a scientist named Mary Hollenbach and her team achieved a breakthrough that reshaped human civilization. Working in a close binary system containing two small dwarf stars orbiting a few light-hours apart, her team constructed a pair of experimental gates anchored deep within each star's gravity well. Using the immense gravitational gradients to stabilize an artificial wormhole between them, they fired a radio pulse into the first gate—and watched it emerge from the second gate hours before the normal-space signal arrived at light speed.
+
+The experiment proved instantaneous communication across interstellar distances was possible. The technology became known as the Hollenbach Gate, and gates were rapidly constructed around viable stars throughout settled space. Because gates had to be positioned deep inside a star's gravity well, signals still had to cross each system at light speed between habitable worlds and their local gate—reducing one-way interstellar communication delays from 6–7 years to 15–30 minutes.
 
 ## 2400
 
@@ -56,11 +58,13 @@ With the Jump Core, ships could be outfitted to travel through Hollenbach Gates,
 
 ### The Calm Before the Storm
 
-Once the major factions could expand into new territories, the hostilities that had simmered for almost 200 years toned down considerably. A new era of prosperity began. Most factions started treating their citizens much better and allowed private corporations once again. This sparked explosive expansion and a search for more Earth-like planets. For a time, expansion was so rapid that as soon as a new gate was erected, ten new gate-ships would pass through to continue pushing outward. Still, there was little point in traveling longer distances in a single leap, as the speed-of-light barrier remained a major constraint.
+Once the major factions could expand into new territories, the hostilities that had simmered for almost 200 years toned down considerably. A new era of prosperity began. Most factions started treating their citizens much better and allowed private corporations once again. This sparked explosive expansion and a search for more Earth-like planets. For a time, expansion was so rapid that as soon as a new gate was erected, ten new gate-ships would pass through to continue pushing outward. Still, fuel mass and long transit times made sending manned expeditions over longer distances impractical, keeping expansion tethered to short hops between neighboring stars.
 
-### The Warp Drive
+### Cryostasis
 
-During this period of relative peace, many technological advancements were made. Wartime had pushed weaponry and space combat tactics forward by leaps and bounds, and now civilian applications of those technologies flourished. The most important of these advancements was the warp drive, formally known as the "Huang Warp Field Generator." Invented by Meng Huang, it emits a field that distorts space around the generator, effectively shortening the distance between two points. The initial warp drive was a rating 2 drive, halving the effective distance, while later models reached ratings of 6 and higher. Warp drives consume a great deal of energy, but they drastically reduce travel times—and most importantly, extend the practical range of gate-ships by easing the limits of the light-speed barrier.
+During this period of relative peace, many technological advancements were made. Wartime had pushed weaponry and space combat tactics forward by leaps and bounds, and now civilian applications of those technologies flourished. The most transformative of these breakthroughs was reliable long-term cryostasis, pioneered by researcher Meng Huang.
+
+Cryopods placed human passengers into deep metabolic suspension for years or even decades with minimal biological wear. Because fuel—and therefore transit time—remained the hard limit on sub-light travel beyond the gate network, cryostasis fundamentally changed what was possible. Manned survey ships, deep-range colonists, and long-haul crews could now cross interstellar voids without needing massive generation-ship habitats or burning through decades of supplies, extending humanity's reach far deeper into uncharted space.
 
 ### Major Colonies
 
@@ -88,7 +92,7 @@ After taking over the bankrupt businesses, the government tried to plead *force 
 
 ### The Harris Drive
 
-Although the war did not initially touch most colonies, it was a watershed event that accelerated weapons technology more in a few years than in the previous century. The war's greatest invention was the Harris Drive, developed by physicist Matthew Harris. It completely redesigned the ion drive, making it up to 50 times more effective and capable of atmospheric operation. This gave rise to a new class of warship, the corvette—a smaller vessel capable of atmospheric flight while still carrying a heavy payload.
+Although the war did not initially touch most colonies, it was a watershed event that accelerated weapons technology more in a few years than in the previous century. The war's greatest invention was the Harris Drive, developed by physicist Matthew Harris. It completely redesigned the ion drive, delivering far greater thrust while achieving 50 times the fuel efficiency in thrust per unit of propellant weight—and, crucially, operating reliably inside planetary atmospheres. This gave rise to a new class of warship, the corvette: a smaller vessel capable of atmospheric flight while still carrying a heavy payload.
 
 The result was far more brutal warfare. Previously, a planet was considered conquered once its orbit was secured due to the threat of unhindered orbital bombardment; now, a world could keep fighting by launching warships directly from the surface.
 
@@ -124,7 +128,7 @@ Eventually, surviving systems either restored contact with their neighbors or be
 
 ### Maestia
 
-Of the pre-war factions, only Maestia—a fairly conservative and isolationist power—survived the collapse largely intact. They managed to shut down their gates at the onset of the war, preserving their five core systems and the gate links between them. They lost eight outer colonies that lacked direct gate connections, and the core systems fought numerous battles against invading fleets arriving by warp. Because their social structure held firm and their industry and fleets stayed at full capacity, however, they eventually defeated every incursion and endured intact.
+Of the pre-war factions, only Maestia—a fairly conservative and isolationist power—survived the collapse largely intact. They managed to shut down their gates at the onset of the war, preserving their five core systems and the gate links between them. They lost eight outer colonies that lacked direct gate connections, and the core systems fought numerous battles against invading sleeper fleets arriving through normal space years after being launched. Because their social structure held firm and their industry and fleets stayed at full capacity, however, they eventually defeated every incursion and endured intact.
 
 Because all external gates paired with Maestian space had been destroyed, they could not expand outward. Combined with their defensive doctrine and isolationist policies, this left Maestia largely alone throughout the late 2700s.
 
@@ -142,6 +146,12 @@ When they eventually ventured beyond their systems and encountered others, the E
 
 Because of this, the Ethife hold pacts with most civilized systems in the galaxy, allowing them to operate their own facilities within territory controlled by other factions. The only major exception is the Ombra.
 
+### Primus Vexillarius (The Ombra)
+
+Not every normal-space war fleet stood down upon finding its home faction gone. One battlefleet—known as *Primus Vexillarius*, and later feared across known space as the Ombra—was left stranded in a desolate star system when the gate network collapsed. Critically low on fuel, with damaged drives and failing cryostasis bays, the fleet nevertheless committed to reaching the nearest inhabited system under sub-light coasting burns. The voyage stretched to more than a century.
+
+Rather than breaking under the isolation, the fleet hardened into a rigid, militant society built on strict martial discipline and an enduring hatred for its enemies. As cryopods failed and generations aged out, the Ombra turned to cloning technology to replenish their warrior ranks. When they finally reached their destination, they conquered and enslaved the unsuspecting colony. So deeply ingrained was their shipborne culture that they never settled among their subjects, choosing instead to rule from orbit and isolated planetary fortresses—a pattern they repeated as they began expanding into neighboring systems.
+
 ## 2800
 
 ### Rebuilding
@@ -152,9 +162,27 @@ Expeditions set out to explore neighboring systems again, often finding them uni
 
 Most worlds lacked complete pre-war records, and what archives did survive were usually gate maps rather than true spatial star charts.
 
+### The Archos Foundation
+
+As the gate network slowly came back online, one fear hung over every negotiation: that a future conflict could trigger another collapse like 2679. No system trusted another to hold control over its interstellar lifelines. To break the deadlock, the rebuilding powers chartered an independent, strictly neutral organization—the Archos Foundation—to maintain and operate all Jump Gates across civilized space.
+
+Designed around rigid operational protocols, high personnel standards, and extensive anti-corruption measures, the Foundation became the quiet guarantor of interstellar travel. While anyone in direct proximity to a gate could technically force a shutdown, doing so was outlawed across nearly every system, cementing the neutrality of the gates as one of the few rules almost all factions respected.
+
 ### The Lost Colonies
 
 During the war, many systems were devastated to the point of losing access to spacefaring technology. As exploration resumed, some of these worlds were rediscovered and brought into new alliances, but many—especially those farther out—remained cut off. Even when systems were known to be inhabited, explorers generally deemed them too risky to approach without establishing communication first, as isolated worlds frequently proved hostile.
+
+### The Federation of Core Systems
+
+As the newly linked core systems began to prosper again, their expansion brought them into direct collision with the Ombra. Faced with a relentless, orbital-dwelling adversary that conquered and enslaved every world in its path, four of the core systems set aside their rivalries and formed a joint military and political union to stop the advance.
+
+The coalition succeeded in halting the Ombra push—and outlived the crisis that created it. Evolving into the Federation of Core Systems, it grew steadily through diplomacy, economic gravity, and absorption of neighboring worlds, guided by an overarching belief that only a single unified government could keep the galaxy from tearing itself apart again.
+
+### The Alliance of Free Worlds
+
+The Federation's steady growth did not sit well with everyone. Many independent systems bordering the core watched the Federation's political and economic reach expand with growing alarm, unwilling to trade their autonomy for a seat on the Federation Council.
+
+In response, a diverse coalition of independent worlds formed the Alliance of Free Worlds. Deliberately structured as a purely military pact rather than a central governing body, the Alliance bound its members together in mutual defense—giving free systems the collective strength to resist encroachment by the Federation and other major powers while preserving their local sovereignty.
 
 ### Black Hole Gate
 

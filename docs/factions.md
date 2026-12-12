@@ -41,18 +41,18 @@ The Ethife have the largest fleet of all factions, but few of their ships are ge
 
 ![Primus Vexillarius](images/Ombra.webp)
 
-Primus Vexillarius, commonly called The Ombra, was a fleet of ships stranded in a desolate solar system during the Great War. The fleet sailed through normal space to the closest populated system. Because they were low on fuel, and some warp drives were broken, they used 1G acceleration to get there. This resulted in a journey of over 100 years.
+Primus Vexillarius, commonly called The Ombra, was a fleet of ships stranded in a desolate star system during the Great War. The fleet sailed through normal space to the closest populated system. Critically low on fuel, with damaged drives and failing cryostasis bays, they were forced into a slow coasting journey that stretched over 100 years.
 
-By the time they got there they had already formed a society based on military discipline, and hatred for their enemies. They used cloning technology to renew their aging warrior pool.
+By the time they arrived, they had already formed a society based on rigid military discipline and hatred for their enemies. As their cryopods failed and their crew aged, they turned to cloning technology to renew their warrior pool.
 
 When they arrived they conquered and enslaved the colony, but The Ombra were so entrenched in their ways that they continued to rule from their ships in orbit. They have since then continued to conquer systems and enslave planets. They always establish orbital stations and/or fortresses on the planets that are isolated from the rest of the population.
 
 ## Minor Factions
 
-### Archos Corporation
+### Archos Foundation
 
-The Archos Corporation is in charge of operating all the gates. They are a neutral organization placed in that position by all the major factions, as they didn't want anyone messing with the gates as part of warfare.
+The Archos Foundation is in charge of operating all the gates. They are a neutral organization placed in that position by all the major factions, as they didn't want anyone messing with the gates as part of warfare.
 
-The Archos Corporation has very high standards regarding personnel and employ a lot of anti-corruption practices to ensure the gates are operated by competent and ethical personnel. These measures are not always 100% effective. But even though problems do occur, it's still considered better than the alternative.
+The Archos Foundation has very high standards regarding personnel and employs extensive anti-corruption practices to ensure the gates are operated by competent and ethical staff. These measures are not always 100% effective, but even though problems do occur, it's still considered far better than the alternative.
 
 The gates are run according to very strict protocols. They can always technically be shut down by anyone in proximity to the gate, but in almost all systems this is highly illegal to do.
