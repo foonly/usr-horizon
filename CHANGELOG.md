@@ -1,5 +1,13 @@
 # Changelog
 
+### 1.7.2 (2026-12-12)
+
+#### Documentation
+
+- history: expand lore and timeline sections (3eadbf4)
+- history: expand worldbuilding and faction descriptions (ef38ecf)
+- history: refine prose and formatting in a brief history (ad44e16)
+
 ### 1.7.1 (2026-08-10)
 
 #### Bug Fixes
@@ -89,4 +97,3 @@
 #### Styles
 
 - css: refine horizon theme sheet styling (0cbc26b)
-
