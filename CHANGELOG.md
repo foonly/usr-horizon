@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.7.4 (2026-12-13)
+
+#### Documentation
+
+- intro: add one-page setting introduction and link in navigation (8062b0f)
+
 ### 1.7.3 (2026-12-13)
 
 #### Documentation
