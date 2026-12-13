@@ -1,5 +1,12 @@
 # Changelog
 
+### 1.7.3 (2026-12-13)
+
+#### Documentation
+
+- site: add VitePress site and auto-deploy workflow (6c54e29)
+- factions: expand faction lore, dossiers, and artwork (a9f26e0)
+
 ### 1.7.2 (2026-12-12)
 
 #### Documentation
