@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 (2026-12-13)
+
+#### Features
+
+- gear: move pack to YAML sources, add Horizon gear, and publish equipment catalog (7f3a64d)
+
 ### 1.7.5 (2026-12-13)
 
 #### Documentation
