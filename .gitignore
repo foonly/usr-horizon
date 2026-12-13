@@ -4,3 +4,7 @@
 
 # Node Modules
 node_modules/
+
+# VitePress build & cache
+docs/.vitepress/cache/
+docs/.vitepress/dist/
