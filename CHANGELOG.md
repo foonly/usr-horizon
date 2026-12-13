@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.8.1 (2026-12-13)
+
+#### Maintenance
+
+- gear: rename AMR to Assault Anti-Materiel Rifle and update description (26d5efb)
+
 ## 1.8.0 (2026-12-13)
 
 #### Features
