@@ -24,6 +24,7 @@ export default defineConfig({
 		siteTitle: "HORIZON",
 
 		nav: [
+			{ text: "Introduction", link: "/introduction" },
 			{ text: "History", link: "/a-brief-history" },
 			{ text: "Factions", link: "/factions" },
 			{ text: "System", link: "/system" },
@@ -40,6 +41,7 @@ export default defineConfig({
 			{
 				text: "The Setting",
 				items: [
+					{ text: "Introduction", link: "/introduction" },
 					{ text: "A Brief History", link: "/a-brief-history" },
 					{ text: "Factions Overview", link: "/factions" },
 				],

@@ -7,6 +7,9 @@ hero:
   tagline: Centuries after the Great War shattered the Jump Gate network, five rival powers, neutral spacer enclaves, and frontier worlds stand on the brink of a new interstellar conflict.
   actions:
     - theme: brand
+      text: Start Here
+      link: /introduction
+    - theme: alt
       text: A Brief History
       link: /a-brief-history
     - theme: alt
