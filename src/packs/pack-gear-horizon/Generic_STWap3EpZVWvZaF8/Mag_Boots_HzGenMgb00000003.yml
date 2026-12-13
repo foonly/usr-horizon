@@ -1,0 +1,30 @@
+folder: STWap3EpZVWvZaF8
+name: Mag-Boots
+type: item
+_id: HzGenMgb00000003
+img: icons/svg/item-bag.svg
+system:
+  weight: 4
+  description: >-
+    <p>Heavy-soled electromagnetic deck boots allowing planet-born crews to walk
+    steadily across metallic ship decks and exterior hulls in zero-G. Disdained
+    by Ethife spacers, but indispensable to nearly everyone else.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenMgb00000003'

@@ -1,0 +1,36 @@
+folder: q7Dssa2iLSXKMKqd
+name: Combat Knife
+type: melee
+_id: HzMelKnf00000001
+img: icons/svg/sword.svg
+system:
+  weight: 1
+  description: >-
+    <p>A composite-alloy survival and fighting blade standard across naval
+    crews, colonial scouts, and frontier spacers. Doubles as an emergency tether
+    cutter and utility tool in zero-G.</p>
+  formula: ''
+  equipped: false
+  damage: 2
+  specialization: knives
+  lethality: moderate
+  quickness: 4
+  impact: 1
+  defenseBonus: 0
+  reach: 0
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzMelKnf00000001'

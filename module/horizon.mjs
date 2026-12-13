@@ -64,10 +64,10 @@ Hooks.once("init", async function () {
 	};
 
 	CONFIG.usr.specializations.driving = {
-		starships: "USR.SpecWheeled",
-		atmospheric: "USR.SpecTracked",
-		astrogation: "USR.SpecHover",
-		sensors: "USR.SpecHeavy",
+		wheeled: "USR.SpecWheeled",
+		tracked: "USR.SpecTracked",
+		hover: "USR.SpecHover",
+		heavy: "USR.SpecHeavy",
 	};
 
 	// Update existing ones for sci-fi context

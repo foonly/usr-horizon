@@ -1,0 +1,40 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Heavy Armor Suit
+type: armor
+_id: QItjGUrLPMB7RKbS
+img: modules/usr-horizon/assets/Heavy%20Suit.webp
+system:
+  weight: 80
+  description: >-
+    <p>A full-body, vacuum-sealed combat exoshell layered with ceramic-composite
+    plates and shock-absorbing gel liners. Built for orbital boarding actions
+    and heavy planetary assaults, offering unmatched protection at the cost of
+    considerable bulk.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 5
+  deflectDie: d4
+  deflectBonus: 10
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1784583029972
+  modifiedTime: 1785685360068
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!QItjGUrLPMB7RKbS'

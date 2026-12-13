@@ -1,0 +1,61 @@
+folder: STWap3EpZVWvZaF8
+name: MED-KIT (Advanced)
+type: item
+_id: 4xlJ1ABjDT8Q32o6
+img: modules/usr-horizon/assets/Med-kit%20advanced.webp
+system:
+  weight: 11
+  description: >-
+    <p>The Advanced Med-Kit is a comprehensive emergency medical system intended
+    for military personnel, emergency responders, hazardous industrial teams,
+    and long-range exploration missions operating far from definitive medical
+    care.</p><p data-start="1578" data-end="2052">In addition to an expanded
+    inventory of trauma supplies and pharmaceuticals, the unit features a
+    sophisticated diagnostic suite capable of full-body injury assessment,
+    continuous vital monitoring, blood chemistry analysis, and pathogen
+    screening. A programmable auto-injector can administer approved medications
+    in precisely measured doses, while the integrated defibrillator provides
+    guided cardiac resuscitation with automatic rhythm analysis and adaptive
+    energy delivery.</p><p data-start="2054" data-end="2343">The onboard medical
+    computer continuously monitors the patient's condition, recommends treatment
+    protocols, records medical events, and provides step-by-step visual guidance
+    for non-specialists. Modular storage allows mission-specific equipment and
+    pharmaceuticals to be added as required.</p><p data-start="2345"
+    data-end="2648">Designed to function in extreme environments—from zero
+    gravity and hostile atmospheres to remote planetary outposts—the Advanced
+    Med-Kit serves as a portable emergency treatment station capable of
+    sustaining critically injured patients until evacuation or advanced medical
+    intervention becomes possible.</p><p data-start="2650"
+    data-end="2658"><strong data-start="2650"
+    data-end="2658">Role</strong></p><ul data-start="2659" data-end="2853"
+    data-is-last-node="" data-is-only-node=""><li data-section-id="uiqw1u"
+    data-start="2659" data-end="2681"><p>Advanced diagnostics</p></li><li
+    data-section-id="br9ulu" data-start="2682" data-end="2713"><p>Critical
+    trauma stabilization</p></li><li data-section-id="o6xtyx" data-start="2714"
+    data-end="2745"><p>Automated medication delivery</p></li><li
+    data-section-id="171s34t" data-start="2746" data-end="2774"><p>Cardiac
+    emergency response</p></li><li data-section-id="npqzs9" data-start="2775"
+    data-end="2801"><p>Extended field treatment</p></li><li
+    data-section-id="719bdi" data-start="2802" data-end="2853"
+    data-is-last-node=""><p>Military, rescue, and deep-space expedition
+    issue</p></li></ul>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785408465487
+  modifiedTime: 1785408585446
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!4xlJ1ABjDT8Q32o6'

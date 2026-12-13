@@ -1,0 +1,30 @@
+folder: STWap3EpZVWvZaF8
+name: Breathing Apparatus
+type: item
+_id: HzGenBrt00000001
+img: icons/svg/item-bag.svg
+system:
+  weight: 2
+  description: >-
+    <p>A lightweight nasal-oral filtration mask and belt-mounted oxygen booster
+    canister. Routine everyday wear on partially terraformed or thin-atmosphere
+    worlds that are otherwise habitable without a full environmental suit.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenBrt00000001'

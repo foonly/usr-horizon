@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Armored Vest
+type: armor
+_id: URlLEeuAzFBChV5v
+img: modules/usr-horizon/assets/Armor%20Vest.webp
+system:
+  weight: 25
+  description: >-
+    <p>A military-grade composite plate carrier built to absorb rifle rounds and
+    fragmentation. Standard torso protection for marine patrols, corporate
+    security teams, and frontier mercenaries.</p>
+  formula: ''
+  equipped: false
+  cover: 2
+  impact: 4
+  deflectDie: d8
+  deflectBonus: 2
+  locations:
+    head: false
+    torso: true
+    arms: false
+    legs: false
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1785234787688
+  modifiedTime: 1785336233760
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!URlLEeuAzFBChV5v'

@@ -1,0 +1,51 @@
+folder: STWap3EpZVWvZaF8
+name: MED-KIT (Basic)
+type: item
+_id: CHqbqmBzDp9fWNuG
+img: modules/usr-horizon/assets/Med-kit.webp
+system:
+  weight: 4
+  description: >-
+    <p>The Basic Med-Kit is the standard emergency medical package issued to
+    civilians, survey teams, cargo crews, and most frontier expeditions.
+    Designed to stabilize patients until professional care is available, it
+    combines essential trauma supplies with a compact diagnostic scanner capable
+    of assessing vital signs and identifying common injuries.</p><p
+    data-start="522" data-end="916">The kit includes sterile dressings, clotting
+    agents, pain management medication, splints, burn treatment, and other field
+    essentials organized in modular compartments for rapid access. Its
+    integrated medical scanner provides immediate readings of heart rate, blood
+    oxygen, temperature, blood pressure, and injury severity, helping even
+    minimally trained users make informed treatment decisions.</p><p
+    data-start="918" data-end="1158">Built for reliability rather than
+    sophistication, the Basic Med-Kit is rugged, rechargeable, and sealed
+    against dust, moisture, and contamination, making it a trusted companion
+    across colony worlds, orbital stations, and deep-space vessels.</p><p
+    data-start="1160" data-end="1168"><strong data-start="1160"
+    data-end="1168">Role</strong></p><ul data-start="1169" data-end="1297"><li
+    data-section-id="1r93usu" data-start="1169" data-end="1194"><p>Emergency
+    stabilization</p></li><li data-section-id="8ub5uu" data-start="1195"
+    data-end="1214"><p>Basic diagnostics</p></li><li data-section-id="yc50d"
+    data-start="1215" data-end="1256"><p>Treatment of minor to moderate
+    injuries</p></li><li data-section-id="boggrr" data-start="1257"
+    data-end="1297"><p>Civilian and expedition standard issue</p></li></ul>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785408201545
+  modifiedTime: 1785408448262
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!CHqbqmBzDp9fWNuG'

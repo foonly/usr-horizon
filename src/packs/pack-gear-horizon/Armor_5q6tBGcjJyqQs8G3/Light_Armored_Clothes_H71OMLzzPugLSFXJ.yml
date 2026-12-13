@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Light Armored Clothes
+type: armor
+_id: H71OMLzzPugLSFXJ
+img: modules/usr-horizon/assets/Light%20Armored%20Clothing.webp
+system:
+  weight: 9
+  description: >-
+    <p>Finer, more concealed armored clothes, like a suit or other finer
+    clothing.</p><p>Armor is difficult to spot from a distance.</p>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 1
+  deflectDie: d4
+  deflectBonus: 0
+  locations:
+    head: false
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1785232913414
+  modifiedTime: 1785336277820
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!H71OMLzzPugLSFXJ'

@@ -1,0 +1,37 @@
+folder: q7Dssa2iLSXKMKqd
+name: Boarding Axe
+type: melee
+_id: HzMelAxe00000003
+img: icons/svg/sword.svg
+system:
+  weight: 5
+  description: >-
+    <p>A heavy reinforced breach-and-boarding hatchet with a pry spike and
+    insulated grip. Carried by Ombra assault cohorts, Grey Fleet privateers, and
+    marine breaching teams to force jammed hatches and cleave through
+    vac-suits.</p>
+  formula: ''
+  equipped: false
+  damage: 4
+  specialization: axes
+  lethality: serious
+  quickness: 2
+  impact: 4
+  defenseBonus: 0
+  reach: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzMelAxe00000003'

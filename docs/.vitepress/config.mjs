@@ -62,6 +62,7 @@ export default defineConfig({
 				text: "Rules & Companion Tools",
 				items: [
 					{ text: "System Variations", link: "/system" },
+					{ text: "Equipment & Gear", link: "/equipment" },
 					{ text: "Interactive Starmap ↗", link: "https://starmap.foonly.dev" },
 					{ text: "Space Travel Calculator ↗", link: "https://stc.foonly.dev" },
 				],

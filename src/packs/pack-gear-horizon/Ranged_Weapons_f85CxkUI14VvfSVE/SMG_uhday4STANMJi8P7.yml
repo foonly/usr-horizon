@@ -1,0 +1,39 @@
+folder: f85CxkUI14VvfSVE
+name: SMG
+type: ranged
+_id: uhday4STANMJi8P7
+img: modules/usr-horizon/assets/SMG.webp
+system:
+  weight: 6
+  description: >-
+    <p>A compact automatic submachine gun engineered for tight corridor
+    engagements aboard starships and orbital stations. Its high burst rate
+    excels at close-quarters suppression without risking hull breaches.</p>
+  formula: ''
+  equipped: false
+  damage: 6
+  specialization: rifles
+  accuracy: 2
+  penetration: 1
+  lethalityModifier: 0
+  shots: 45
+  reload: 1
+  ammo: 45
+  burst: 4
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1784582720006
+  modifiedTime: 1785449287242
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!uhday4STANMJi8P7'

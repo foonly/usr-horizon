@@ -1,0 +1,20 @@
+type: Item
+folder: null
+name: Generic
+color: null
+sorting: a
+_id: STWap3EpZVWvZaF8
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785408181547
+  modifiedTime: 1785408181547
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!STWap3EpZVWvZaF8'

@@ -1,0 +1,40 @@
+folder: f85CxkUI14VvfSVE
+name: MMG
+type: ranged
+_id: c4rc66HjzLWBPxJC
+img: modules/usr-horizon/assets/MMG.webp
+system:
+  weight: 35
+  description: >-
+    <p>A heavy tripod- or harness-mounted machine gun firing high-penetration
+    rounds capable of shredding light cover and armored infantry squads.
+    Typically deployed by fortified garrisons and drop-ship support teams.</p>
+  formula: ''
+  equipped: false
+  damage: 8
+  specialization: heavyWeapons
+  accuracy: 5
+  penetration: 7
+  lethalityModifier: 0
+  shots: 150
+  magazine: 0
+  reload: 2
+  ammo: 150
+  burst: 4
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785242637675
+  modifiedTime: 1785449275677
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!c4rc66HjzLWBPxJC'

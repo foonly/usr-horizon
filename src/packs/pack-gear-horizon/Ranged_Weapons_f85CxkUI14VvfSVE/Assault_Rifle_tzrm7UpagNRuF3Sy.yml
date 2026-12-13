@@ -1,0 +1,40 @@
+folder: f85CxkUI14VvfSVE
+name: Assault Rifle
+type: ranged
+_id: tzrm7UpagNRuF3Sy
+img: modules/usr-horizon/assets/Assault.webp
+system:
+  weight: 8
+  description: >-
+    <p>The rugged ballistic workhorse of Federation, Alliance, and planetary
+    militia infantry across known space. Modular, easy to field-strip, and
+    compatible with standard caseless ammunition from Core worlds to the
+    fringes.</p>
+  formula: ''
+  equipped: false
+  damage: 7
+  specialization: rifles
+  accuracy: 4
+  penetration: 4
+  lethalityModifier: 0
+  shots: 45
+  reload: 1
+  ammo: 45
+  burst: 3
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1784582806308
+  modifiedTime: 1785685813125
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!tzrm7UpagNRuF3Sy'

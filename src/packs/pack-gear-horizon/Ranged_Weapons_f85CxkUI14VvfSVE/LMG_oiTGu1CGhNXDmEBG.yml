@@ -1,0 +1,40 @@
+folder: f85CxkUI14VvfSVE
+name: LMG
+type: ranged
+_id: oiTGu1CGhNXDmEBG
+img: modules/usr-horizon/assets/LMG.webp
+system:
+  weight: 17
+  description: >-
+    <p>A belt-fed squad automatic weapon designed to lock down corridors,
+    landing zones, and chokepoints under sustained suppressive fire. Common
+    among Federation marine squads and Alliance boarding teams.</p>
+  formula: ''
+  equipped: false
+  damage: 7
+  specialization: heavyWeapons
+  accuracy: 4
+  penetration: 6
+  lethalityModifier: 0
+  shots: 250
+  magazine: 0
+  reload: 2
+  ammo: 250
+  burst: 6
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785242437992
+  modifiedTime: 1785449268955
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!oiTGu1CGhNXDmEBG'

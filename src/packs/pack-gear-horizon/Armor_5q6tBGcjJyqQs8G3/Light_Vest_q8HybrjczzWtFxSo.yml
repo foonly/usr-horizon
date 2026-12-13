@@ -1,0 +1,36 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Light Vest
+type: armor
+_id: q8HybrjczzWtFxSo
+img: modules/usr-horizon/assets/Light%20Vest.webp
+system:
+  weight: 8
+  description: >-
+    <p>A slim woven-fiber ballistic vest worn discreetly beneath civilian shirts
+    or spacer coveralls. Offers solid protection against low-caliber sidearms
+    and shrapnel without restricting movement.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 1
+  deflectDie: d8
+  deflectBonus: 0
+  locations:
+    torso: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1784553259255
+  modifiedTime: 1785336266519
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!q8HybrjczzWtFxSo'

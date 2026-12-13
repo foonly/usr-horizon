@@ -26,6 +26,27 @@ jobs:
           commit_suffix: "[skip ci]"
           version_file: "module.json"
 
+      - name: Setup pnpm
+        if: steps.foonver.outputs.is_bumped == 'true'
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - name: Setup Node.js
+        if: steps.foonver.outputs.is_bumped == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "pnpm"
+
+      - name: Install dependencies
+        if: steps.foonver.outputs.is_bumped == 'true'
+        run: pnpm install --frozen-lockfile
+
+      - name: Build Foundry packs
+        if: steps.foonver.outputs.is_bumped == 'true'
+        run: pnpm run packs:build
+
       - name: Create Release Zip
         if: steps.foonver.outputs.is_bumped == 'true'
         run: zip -r usr-horizon.zip * -x@.zipexclude

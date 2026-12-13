@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Chemical Hazard Suit
+type: armor
+_id: HzArmChm00000002
+img: icons/svg/shield.svg
+system:
+  weight: 24
+  description: >-
+    <p>A heavy multi-layer environmental suit engineered for toxic, corrosive,
+    or storm-wracked worlds such as Terebel III and Tyl. Sealed against acidic
+    vapors, electrical discharges, and bio-contaminants with a 12-hour
+    closed-loop scrubber.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 2
+  deflectDie: d4
+  deflectBonus: 1
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmChm00000002'

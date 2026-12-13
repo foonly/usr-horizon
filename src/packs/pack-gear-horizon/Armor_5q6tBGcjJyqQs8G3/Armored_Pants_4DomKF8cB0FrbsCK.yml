@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Armored Pants
+type: armor
+_id: 4DomKF8cB0FrbsCK
+img: modules/usr-horizon/assets/Armored%20Pants.webp
+system:
+  weight: 7
+  description: >-
+    <div style="" class="editor-content"><p>A bit heavier pants. Although armor
+    is concealed, the pants looks heavy.</p></div>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 3
+  deflectDie: d6
+  deflectBonus: 0
+  locations:
+    head: false
+    torso: false
+    arms: false
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1785233451872
+  modifiedTime: 1785336142931
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!4DomKF8cB0FrbsCK'

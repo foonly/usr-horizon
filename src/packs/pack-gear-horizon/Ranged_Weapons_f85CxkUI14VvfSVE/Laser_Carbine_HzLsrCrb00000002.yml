@@ -1,0 +1,37 @@
+folder: f85CxkUI14VvfSVE
+name: Laser Carbine
+type: ranged
+_id: HzLsrCrb00000002
+img: icons/svg/lightning.svg
+system:
+  weight: 7
+  description: >-
+    <p>A pinpoint military optical-beam carbine favored for zero-G boarding
+    actions and orbital defense. Zero recoil and near-instantaneous beam travel
+    grant exceptional accuracy at medium range.</p>
+  formula: ''
+  equipped: false
+  damage: 7
+  specialization: lasers
+  accuracy: 5
+  penetration: 3
+  lethalityModifier: 0
+  shots: 40
+  reload: 1
+  ammo: 40
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzLsrCrb00000002'

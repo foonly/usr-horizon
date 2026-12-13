@@ -1,0 +1,39 @@
+folder: f85CxkUI14VvfSVE
+name: Sniper Rifle
+type: ranged
+_id: DX65h10vBxZ53fat
+img: modules/usr-horizon/assets/Sniper.webp
+system:
+  weight: 16
+  description: >-
+    <p>A long-barreled precision rifle equipped with digital ballistic optics
+    and low-signature muzzle baffling. Favored by planetary scouts, Maestian
+    marksmen, and Veritate mountain insurgents for engaging targets across
+    extreme distances.</p>
+  formula: ''
+  equipped: false
+  damage: 9
+  specialization: rifles
+  accuracy: 7
+  penetration: 4
+  lethalityModifier: 0
+  shots: 15
+  reload: 1
+  ammo: 15
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1784582879184
+  modifiedTime: 1785685963464
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!DX65h10vBxZ53fat'

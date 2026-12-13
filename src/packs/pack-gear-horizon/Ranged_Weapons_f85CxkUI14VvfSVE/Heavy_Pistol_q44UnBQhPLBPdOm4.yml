@@ -1,0 +1,39 @@
+folder: f85CxkUI14VvfSVE
+name: Heavy Pistol
+type: ranged
+_id: q44UnBQhPLBPdOm4
+img: modules/usr-horizon/assets/Heavy%20Pistol.webp
+system:
+  weight: 4
+  description: >-
+    <p>A high-caliber service sidearm firing armor-piercing rounds capable of
+    punching through light ballistic vests and thin bulkhead panels. Standard
+    issue for frontier marshals, syndicate enforcers, and naval security
+    teams.</p>
+  formula: ''
+  equipped: false
+  damage: 7
+  specialization: pistols
+  accuracy: 1
+  penetration: 3
+  lethalityModifier: 0
+  shots: 13
+  reload: 1
+  ammo: 13
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1784558225522
+  modifiedTime: 1785685445047
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!q44UnBQhPLBPdOm4'

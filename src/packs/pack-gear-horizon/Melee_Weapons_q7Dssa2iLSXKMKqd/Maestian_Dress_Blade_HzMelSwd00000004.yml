@@ -1,0 +1,36 @@
+folder: q7Dssa2iLSXKMKqd
+name: Maestian Dress Blade
+type: melee
+_id: HzMelSwd00000004
+img: icons/svg/sword.svg
+system:
+  weight: 3
+  description: >-
+    <p>A finely balanced ceremonial officer saber forged from dense Aegis alloy.
+    Far from merely decorative, its razor-honed edge and guard make it a lethal
+    dueling weapon prized by Maestian nobility and naval officers.</p>
+  formula: ''
+  equipped: false
+  damage: 3
+  specialization: swords
+  lethality: serious
+  quickness: 4
+  impact: 2
+  defenseBonus: 2
+  reach: 2
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzMelSwd00000004'

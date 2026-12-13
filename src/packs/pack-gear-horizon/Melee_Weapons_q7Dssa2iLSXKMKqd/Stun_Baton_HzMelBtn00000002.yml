@@ -1,0 +1,36 @@
+folder: q7Dssa2iLSXKMKqd
+name: Stun Baton
+type: melee
+_id: HzMelBtn00000002
+img: icons/svg/sword.svg
+system:
+  weight: 2
+  description: >-
+    <p>A telescoping shock baton issued to station security, Federation customs
+    officers, and shipboard constables. Delivers a high-voltage incapacitating
+    jolt without risking hull punctures or lethal escalation.</p>
+  formula: ''
+  equipped: false
+  damage: 2
+  specialization: clubs
+  lethality: stun
+  quickness: 3
+  impact: 2
+  defenseBonus: 1
+  reach: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzMelBtn00000002'

@@ -1,0 +1,38 @@
+folder: f85CxkUI14VvfSVE
+name: Anti-Materiel Rifle
+type: ranged
+_id: FzRuWOtwYjWyZFeC
+img: modules/usr-horizon/assets/AMR.webp
+system:
+  weight: 30
+  description: >-
+    <p>A heavy-caliber kinetic rifle built to disable armored vehicles, hardened
+    drone frames, light corvette sensors, and heavy combat suits. Its immense
+    recoil demands a braced firing position or bipod.</p>
+  formula: ''
+  equipped: false
+  damage: 10
+  specialization: heavyWeapons
+  accuracy: 4
+  penetration: 6
+  lethalityModifier: 1
+  shots: 6
+  reload: 1
+  ammo: 6
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1784585500939
+  modifiedTime: 1785243214517
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!FzRuWOtwYjWyZFeC'

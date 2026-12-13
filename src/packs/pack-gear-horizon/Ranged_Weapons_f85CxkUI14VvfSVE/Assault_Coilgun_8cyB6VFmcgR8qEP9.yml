@@ -1,0 +1,41 @@
+folder: f85CxkUI14VvfSVE
+name: Assault Coilgun
+type: ranged
+_id: 8cyB6VFmcgR8qEP9
+img: modules/usr-horizon/assets/Coilgun%20Assault.webp
+system:
+  weight: 14
+  description: >-
+    <p>An electromagnetic rifle accelerating dense ferromagnetic darts along
+    sequential induction coils. Heavier than conventional rifles and demanding
+    charged power cells, it delivers punishing kinetic trauma with minimal
+    muzzle flash.</p>
+  formula: ''
+  equipped: false
+  damage: 9
+  specialization: rifles
+  accuracy: 2
+  penetration: 1
+  lethalityModifier: 0
+  shots: 25
+  magazine: 0
+  reload: 1
+  ammo: 25
+  burst: 3
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1785246740588
+  modifiedTime: 1785449250117
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!8cyB6VFmcgR8qEP9'

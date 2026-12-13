@@ -1,0 +1,20 @@
+type: Item
+folder: null
+name: Ranged Weapons
+color: null
+sorting: a
+_id: f85CxkUI14VvfSVE
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.2.1
+  createdTime: 1784553152025
+  modifiedTime: 1784553152025
+  lastModifiedBy: jB4cUluIR5fyBgRK
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!f85CxkUI14VvfSVE'

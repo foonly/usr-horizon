@@ -8,3 +8,6 @@ node_modules/
 # VitePress build & cache
 docs/.vitepress/cache/
 docs/.vitepress/dist/
+
+# Compiled Foundry LevelDB packs (built from src/packs/)
+packs/*/

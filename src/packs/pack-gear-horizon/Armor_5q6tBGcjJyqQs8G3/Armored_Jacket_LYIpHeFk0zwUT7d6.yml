@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Armored Jacket
+type: armor
+_id: LYIpHeFk0zwUT7d6
+img: modules/usr-horizon/assets/Armored%20Jacket.webp
+system:
+  weight: 11
+  description: >-
+    <p>A bit heavier jacket. Although armor is concealed, the jacket looks
+    heavy.</p>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 3
+  deflectDie: d6
+  deflectBonus: 0
+  locations:
+    head: false
+    torso: true
+    arms: true
+    legs: false
+effects: []
+sort: 0
+ownership:
+  default: 0
+  KuxmnlNfOKojH0gZ: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.0
+  createdTime: 1785233078555
+  modifiedTime: 1785336134245
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!LYIpHeFk0zwUT7d6'

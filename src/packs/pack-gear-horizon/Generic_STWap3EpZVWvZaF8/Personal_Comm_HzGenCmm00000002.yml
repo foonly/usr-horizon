@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Personal Comm
+type: item
+_id: HzGenCmm00000002
+img: icons/svg/item-bag.svg
+system:
+  weight: 1
+  description: >-
+    <p>A rugged handheld communicator and data slate providing live
+    local/orbital voice and video, gate-routed interstellar messaging, strong
+    end-to-end encryption, and a direct two-way interface for transferring
+    cryptographic cash keys.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenCmm00000002'

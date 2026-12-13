@@ -1,0 +1,38 @@
+folder: f85CxkUI14VvfSVE
+name: Light Pistol
+type: ranged
+_id: EVEeN2048ULZSeLZ
+img: modules/usr-horizon/assets/Light%20Pistol.webp
+system:
+  weight: 3
+  description: >-
+    <p>A compact, low-recoil ballistic sidearm widely carried by civilians,
+    merchant spacers, and shipboard officers. Easy to conceal and reliable in
+    dusty colony conditions, though it struggles against heavy armor.</p>
+  formula: ''
+  equipped: false
+  damage: 6
+  specialization: pistols
+  accuracy: 1
+  penetration: 0
+  lethalityModifier: 0
+  shots: 18
+  reload: 1
+  ammo: 18
+effects: []
+sort: 0
+ownership:
+  default: 0
+  jB4cUluIR5fyBgRK: 3
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.4.3
+  createdTime: 1784555623973
+  modifiedTime: 1785449311619
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!EVEeN2048ULZSeLZ'

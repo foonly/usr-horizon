@@ -1,0 +1,38 @@
+folder: f85CxkUI14VvfSVE
+name: Laser Pistol
+type: ranged
+_id: HzLsrPst00000001
+img: icons/svg/lightning.svg
+system:
+  weight: 3
+  description: >-
+    <p>A compact, recoilless directed-energy sidearm powered by replaceable
+    high-density power cells. Prized aboard zero-G habitats and starships where
+    ballistic recoil throws shooters off-axis, though less effective in dense
+    smoke or dust.</p>
+  formula: ''
+  equipped: false
+  damage: 5
+  specialization: lasers
+  accuracy: 3
+  penetration: 2
+  lethalityModifier: 0
+  shots: 30
+  reload: 1
+  ammo: 30
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzLsrPst00000001'

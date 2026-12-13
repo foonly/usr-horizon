@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Vac-Suit (Utility)
+type: armor
+_id: HzArmVac00000001
+img: icons/svg/shield.svg
+system:
+  weight: 18
+  description: >-
+    <p>A rugged, self-sealing vacuum pressure suit standard aboard starships and
+    orbital stations. Includes an 8-hour oxygen reserve, short-range suit radio,
+    radiation liner, and integrated magnetic boots for exterior hull work.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 1
+  deflectDie: d4
+  deflectBonus: 0
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797199587762
+  modifiedTime: 1797199587762
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmVac00000001'
