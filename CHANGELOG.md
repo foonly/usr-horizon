@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.7.5 (2026-12-13)
+
+#### Documentation
+
+- tech: add technology reference page and align spin-gravity lore (02e8285)
+
 ### 1.7.4 (2026-12-13)
 
 #### Documentation
