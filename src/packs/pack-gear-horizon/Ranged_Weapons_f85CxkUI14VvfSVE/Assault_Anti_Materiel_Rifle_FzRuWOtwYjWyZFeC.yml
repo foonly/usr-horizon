@@ -1,14 +1,16 @@
 folder: f85CxkUI14VvfSVE
-name: Anti-Materiel Rifle
+name: Assault Anti-Materiel Rifle
 type: ranged
 _id: FzRuWOtwYjWyZFeC
 img: modules/usr-horizon/assets/AMR.webp
 system:
   weight: 30
   description: >-
-    <p>A heavy-caliber kinetic rifle built to disable armored vehicles, hardened
-    drone frames, light corvette sensors, and heavy combat suits. Its immense
-    recoil demands a braced firing position or bipod.</p>
+    <p>A compact, heavy-caliber assault rifle built primarily to punch through
+    heavy combat suits at close to medium range, while remaining effective
+    against light vehicles and hardened drones. Balanced to be shoulder-fired
+    standing on the move rather than strictly from a braced position, though
+    its recoil is considerable.</p>
   formula: ''
   equipped: false
   damage: 10
