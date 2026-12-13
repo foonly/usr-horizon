@@ -166,7 +166,7 @@ Most worlds lacked complete pre-war records, and what archives did survive were 
 
 As the gate network slowly came back online, one fear hung over every negotiation: that a future conflict could trigger another collapse like 2679. No system trusted another to hold control over its interstellar lifelines. To break the deadlock, the rebuilding powers chartered an independent, strictly neutral organization—the Archos Foundation—to maintain and operate all Jump Gates across civilized space.
 
-Designed around rigid operational protocols, high personnel standards, and extensive anti-corruption measures, the Foundation became the quiet guarantor of interstellar travel. While anyone in direct proximity to a gate could technically force a shutdown, doing so was outlawed across nearly every system, cementing the neutrality of the gates as one of the few rules almost all factions respected.
+Designed around rigid operational protocols, high personnel standards, and extensive anti-corruption measures, the Foundation became the quiet guarantor of interstellar travel. Originally headquartered in the Core, it later relocated its main seat to Ethife space to alleviate growing concerns over Federation influence—maintaining only a small regional base within each major faction. While anyone in direct proximity to a gate could technically force a shutdown, doing so was outlawed across nearly every system, cementing the neutrality of the gates as one of the few rules almost all factions respected.
 
 ### The Lost Colonies
 
@@ -192,15 +192,15 @@ Throughout the 2900s, the Federation expanded steadily until it became the large
 
 ### The Alliance of Free Worlds
 
-The Federation's steady growth did not sit well with everyone. Many independent systems bordering the core—and further out along the trade routes—watched the Federation's political and economic reach expand with growing alarm, unwilling to trade their autonomy for a seat on the Council.
+The Federation's steady growth did not sit well with everyone. When the Federation moved to annex the vital agricultural system of Ghienna, a coalition of alarmed independent worlds banded together to resist—marking the birth of the Alliance of Free Worlds.
 
-In response, a diverse coalition of independent worlds formed the Alliance of Free Worlds. Deliberately structured as a purely military pact rather than a central governing body, the Alliance bound its members together in mutual defense—giving free systems the collective strength to resist encroachment by the Federation and other major powers while preserving their local sovereignty.
+Still too weak and disorganized to match the Federation fleet, the nascent Alliance could not hold the initial border systems, which fell under Federation control. Rather than dissolving, the surviving free worlds pulled back and rebuilt their collective strength further out, eventually establishing Hyperion as the Alliance's organizational and strategic coordination center. Deliberately structured as a purely military pact rather than a central governing body, the Alliance gave independent systems the shared strength to deter encroachment while preserving their local sovereignty.
 
 ### The Rediscovery of Sol
 
 Humanity's home system had been cut off during the Collapse and remained lost to the rebuilt gate network for centuries. Already heavily polluted and resource-depleted before the Great War—with Mars and the Jovian colonies standing as at least equal powers alongside Earth—Sol grew deeply cautious about reaching out to surrounding stars after the gates fell silent. Turning inward during the long isolation, Earth devoted generations to cleaning up its environment and rebuilding its domestic industrial base alongside its Martian and Jovian neighbors.
 
-Contact was finally re-established when an unstable wormhole was projected to Sol from the Valhalla Black Hole Gate, opening radio communication across the void. A permanent gate was completed a few years later. Situated out on the fringes of the connected gate network, Sol was no longer the center of human civilization—merely one resilient, independent system among many. In time, Sol joined the Alliance of Free Worlds.
+Contact was finally re-established when an unstable wormhole was projected to Sol from the Valhalla Black Hole Gate, opening radio communication across the void. A permanent gate was completed a few years later. Situated out on the fringes of the connected gate network, Sol was no longer the center of human civilization—merely one resilient, independent system among many. In time, Sol joined the Alliance of Free Worlds, while its reconnection also sparked cautious survey expeditions into the many lost pre-war systems still scattered around humanity's old heartland.
 
 ## 3000
 
