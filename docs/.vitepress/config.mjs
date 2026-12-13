@@ -27,6 +27,7 @@ export default defineConfig({
 			{ text: "Introduction", link: "/introduction" },
 			{ text: "History", link: "/a-brief-history" },
 			{ text: "Factions", link: "/factions" },
+			{ text: "Technology", link: "/technology" },
 			{ text: "System", link: "/system" },
 			{
 				text: "Tools",
@@ -44,6 +45,7 @@ export default defineConfig({
 					{ text: "Introduction", link: "/introduction" },
 					{ text: "A Brief History", link: "/a-brief-history" },
 					{ text: "Factions Overview", link: "/factions" },
+					{ text: "Technology", link: "/technology" },
 				],
 			},
 			{

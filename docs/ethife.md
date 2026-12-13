@@ -6,7 +6,7 @@
 
 The Ethife are a people of lifelong spacers born from catastrophe. When a doomsday bomb ruined their already borderline-habitable homeworld—now known as **Old Ethife**—during the Great War, the surviving asteroid-belt miners took in the few planetary refugees who escaped and sealed themselves behind three salvageable jump gates. Cut off from the rest of humanity across four planetless systems for generations, they never looked back toward planetary life.
 
-Generations in microgravity, paired with pragmatic, widespread genetic modification, have shaped the Ethife into a visibly distinct branch of humanity. Most are tall, markedly slender, and pale, with subtle dermal markings, bone-density stabilization, radiation resistance, and elongated, agile limbs and bare feet suited to zero-G movement. Because Ethife ships and habitats rarely bother with artificial gravity—and because Ethife almost never descend into planetary gravity wells—most planet-dwellers have never met one in person and regard them as deeply alien.
+Generations in microgravity, paired with pragmatic, widespread genetic modification, have shaped the Ethife into a visibly distinct branch of humanity. Most are tall, markedly slender, and pale, with subtle dermal markings, bone-density stabilization, radiation resistance, and elongated, agile limbs and bare feet suited to zero-G movement. Because Ethife ships and habitats rarely bother with spin gravity—and because Ethife almost never descend into planetary gravity wells—most planet-dwellers have never met one in person and regard them as deeply alien.
 
 ### Consensus, Guilds & Solidarity
 
@@ -46,7 +46,7 @@ Beyond their four home systems, Ethife stations anchor commerce across known spa
 
 The Ethife possess the largest total fleet of any faction in known space, though only a small fraction consists of purpose-built warships.
 
-- **Pure Void Architecture:** Unburdened by atmospheric aerodynamics or artificial-gravity deck layouts, Ethife vessels are utilitarian, spindly truss-and-module craft built never to enter a planetary atmosphere. Radial zero-G corridors and tether-assisted movement let Ethife ships operate with **far smaller crews** while devoting far more internal volume to cargo, reactors, fuel, and drone bays.
+- **Pure Void Architecture:** Unburdened by atmospheric aerodynamics or spin-gravity deck layouts, Ethife vessels are utilitarian, spindly truss-and-module craft built never to enter a planetary atmosphere. Radial zero-G corridors and tether-assisted movement let Ethife ships operate with **far smaller crews** while devoting far more internal volume to cargo, reactors, fuel, and drone bays.
 - **Asymmetric Defense & Integrated Drone E-War:** Non-aggressive and cautious in using force, the Ethife avoid toe-to-toe railgun slugging matches with Maestian or Federation capital hulls. When forced to fight, they favor **standoff range, long-range missile salvos, high-powered mining lasers, modular "Q-ship" freighters, and unified drone bays**. Rather than mounting separate decoy or countermeasure launchers like planet-dweller navies, Ethife vessels integrate electronic warfare directly into their drone systems—deploying jamming, sensor-spoofing, and decoy drones from the same modular bays as their repair, mining, and combat drones.
 - **Hull Designations:** `E` (Commercial / Industrial Craft) and `EDV` (Ethife Defense Vessel).
 

@@ -27,4 +27,5 @@ Whether you are free traders hauling cargo through Archos gates, deep-rim scouts
 
 - Read the full timeline in **[A Brief History](a-brief-history.md)**.
 - Explore every power, megacorporation, syndicate, and insurgency in **[Factions Overview](factions.md)**.
+- Dive into Jump Gates, drives, AI law, and weaponry in **[Technology](technology.md)**.
 - Check Horizon-specific USR rules in **[System Variations](system.md)**, or chart your course on the **[Interactive Starmap](https://starmap.foonly.dev)**.

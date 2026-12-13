@@ -42,7 +42,7 @@ For all its expansionist pressure, the Federation delivers genuine stability. Fe
 
 ![Ethife](images/Ethife.webp)
 
-The Ethife are a people of lifelong spacers. Having abandoned planetary life after their homeworld was ruined in the Great War, they maintain no planetary colonies and instead inhabit vast space stations, mobile habitats, and asteroid-belt facilities. Heavily adapted to zero-G living, they rarely bother with artificial gravity aboard their ships.
+The Ethife are a people of lifelong spacers. Having abandoned planetary life after their homeworld was ruined in the Great War, they maintain no planetary colonies and instead inhabit vast space stations, mobile habitats, and asteroid-belt facilities. Heavily adapted to zero-G living, they rarely bother with spin gravity aboard their ships.
 
 Generations spent in microgravity—combined with widespread genetic modification—have left the Ethife tall, slender, and markedly varied in appearance. Because they rarely venture planetside, most planet-dwellers have never seen an Ethife in person and regard them as deeply alien. They have no central government or supreme military leader, yet they share a powerful cultural bond and reliably rally to one another's aid against outside threats.
 
