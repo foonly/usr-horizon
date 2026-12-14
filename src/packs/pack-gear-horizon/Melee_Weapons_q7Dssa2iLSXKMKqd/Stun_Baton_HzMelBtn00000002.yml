@@ -2,7 +2,7 @@ folder: q7Dssa2iLSXKMKqd
 name: Stun Baton
 type: melee
 _id: HzMelBtn00000002
-img: icons/svg/sword.svg
+img: modules/usr-horizon/assets/Stun%20Baton.webp
 system:
   weight: 2
   description: >-

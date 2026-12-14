@@ -2,7 +2,7 @@ folder: q7Dssa2iLSXKMKqd
 name: Boarding Axe
 type: melee
 _id: HzMelAxe00000003
-img: icons/svg/sword.svg
+img: modules/usr-horizon/assets/Boarding%20Axe.webp
 system:
   weight: 5
   description: >-

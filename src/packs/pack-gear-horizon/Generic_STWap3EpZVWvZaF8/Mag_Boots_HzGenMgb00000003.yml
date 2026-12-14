@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Mag-Boots
 type: item
 _id: HzGenMgb00000003
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Mag-Boots.webp
 system:
   weight: 4
   description: >-

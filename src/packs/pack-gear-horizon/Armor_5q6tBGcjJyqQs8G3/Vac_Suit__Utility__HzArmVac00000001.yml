@@ -2,7 +2,7 @@ folder: 5q6tBGcjJyqQs8G3
 name: Vac-Suit (Utility)
 type: armor
 _id: HzArmVac00000001
-img: icons/svg/shield.svg
+img: modules/usr-horizon/assets/Vac-Suit.webp
 system:
   weight: 18
   description: >-

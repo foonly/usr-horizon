@@ -2,7 +2,7 @@ folder: q7Dssa2iLSXKMKqd
 name: Combat Knife
 type: melee
 _id: HzMelKnf00000001
-img: icons/svg/sword.svg
+img: modules/usr-horizon/assets/Combat%20Knife.webp
 system:
   weight: 1
   description: >-

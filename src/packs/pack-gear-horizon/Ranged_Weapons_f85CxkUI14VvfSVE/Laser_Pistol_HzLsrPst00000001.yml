@@ -2,7 +2,7 @@ folder: f85CxkUI14VvfSVE
 name: Laser Pistol
 type: ranged
 _id: HzLsrPst00000001
-img: icons/svg/lightning.svg
+img: modules/usr-horizon/assets/Laser%20Pistol.webp
 system:
   weight: 3
   description: >-

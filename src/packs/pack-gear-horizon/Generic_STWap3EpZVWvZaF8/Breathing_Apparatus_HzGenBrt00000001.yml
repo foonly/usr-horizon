@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Breathing Apparatus
 type: item
 _id: HzGenBrt00000001
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Breathing%20Apparatus.webp
 system:
   weight: 2
   description: >-

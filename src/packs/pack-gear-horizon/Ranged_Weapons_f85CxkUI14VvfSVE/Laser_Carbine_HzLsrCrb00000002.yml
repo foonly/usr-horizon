@@ -2,7 +2,7 @@ folder: f85CxkUI14VvfSVE
 name: Laser Carbine
 type: ranged
 _id: HzLsrCrb00000002
-img: icons/svg/lightning.svg
+img: modules/usr-horizon/assets/Laser%20Carbine.webp
 system:
   weight: 7
   description: >-

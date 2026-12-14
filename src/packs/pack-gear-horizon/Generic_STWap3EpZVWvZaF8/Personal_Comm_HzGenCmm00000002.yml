@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Personal Comm
 type: item
 _id: HzGenCmm00000002
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Personal%20Comm.webp
 system:
   weight: 1
   description: >-
