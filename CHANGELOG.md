@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0 (2026-12-14)
+
+#### Features
+
+- gear: add square WebP icons for remaining 11 equipment items (1ca16e9)
+
 ### 1.8.1 (2026-12-13)
 
 #### Maintenance
