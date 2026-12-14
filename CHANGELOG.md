@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.9.1 (2026-12-14)
+
+#### Misc
+
+- art(gear): redesign Laser Pistol and Laser Carbine as solid-state emitters (39b20f2)
+
 ## 1.9.0 (2026-12-14)
 
 #### Features
