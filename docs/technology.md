@@ -43,6 +43,15 @@ Early solar colonization relied on low-thrust ion propulsion. In 2193, Edward Mi
 ### The Harris Drive
 Developed during the early stages of the Great War by physicist Matthew Harris, the **Harris Drive** completely redesigned ion propulsion—delivering dramatically higher thrust while achieving **50 times the fuel efficiency** (thrust per unit of propellant weight) and operating reliably inside planetary atmospheres. This made surface-launched atmospheric warships (**corvettes**) viable while true capital ships remained strictly void-only.
 
+### The Voss Drive ("Torch Drive")
+Developed during the Isolation in the 2740s by Ethife physicist Elena Voss at the Merope Scientific Vault, the **Voss Drive**—universally nicknamed the **Torch Drive**—is an antimatter-catalyzed plasma torch built for efficient long-range void transit. Rather than burning pure antimatter, it injects microgram-scale streams of bred antimatter into magnetically confined hydrogen reaction mass, achieving far higher exhaust velocities than conventional ion drives and dramatically reducing propellant mass requirements on long-haul burns.
+
+The efficiency comes with strict operational limits:
+- **Low Thrust:** Waste-heat rejection limits keep acceleration modest—comparable to the older Miller Drive rather than the high-G Harris Drive. Ships therefore pair Voss Drives for long-range cruising with Harris Drives or maneuvering thrusters for combat, docking, and emergency escapes.
+- **12-Hour Spin-Up:** Bringing a Voss Drive online takes roughly **12 hours** to chill superconducting magnetic nozzles, deploy and equalize radiator arrays, stabilize containment fields, and safely decant antimatter from hardened storage cells into the feed manifold.
+- **Void-Only & Unmistakable:** Because its magnetic nozzle requires vacuum and its exhaust emits fierce plasma and hard radiation, a Torch Drive can never be lit in atmosphere or near crowded stations. Once ignited, its thermal and gamma plume makes stealth impossible across an entire star system.
+- **Regulated Fuel:** While orbital solar and fusion breeding stations produce antimatter routinely across civilized space, its weapon potential means purchasing, transporting, and possessing antimatter cells requires strict government licensing in most systems—making Torch Drives standard for licensed freighters, deep-rim scouts, gate-ships, and navies, while leaving unlicensed crews to rely on Harris drives or the black market.
+
 ---
 
 ## Shipboard Systems & Habitats

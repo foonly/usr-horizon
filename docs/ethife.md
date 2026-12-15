@@ -34,7 +34,7 @@ The raw-materials engine of Ethife industry. Built around the desolate, low-grav
 The Ethife energy and food-security hub. Orbiting the massive violet gas giant **Sansuna-Gas**, `Siphon Station 7` and `Sansuna Fuel Depot` harvest vast quantities of hydrogen and volatiles, while `Mobile Harvest-Gamma` cycles through the system's Goldilocks zone.
 
 #### Merope
-A quiet, cold scientific sanctuary preserved unbroken since the Great War. Centered on the methane-ice world **Merope-Ice** (0.38G), `Glacial Drill-Alpha` extracts rare isotopes while the `Merope Scientific Vault` safeguards pre-war technical archives, genetic records, and zero-G engineering research.
+A quiet, cold scientific sanctuary preserved unbroken since the Great War. Centered on the methane-ice world **Merope-Ice** (0.38G), `Glacial Drill-Alpha` extracts rare isotopes while the `Merope Scientific Vault` safeguards pre-war technical archives, genetic records, and zero-G engineering research—and served as the birthplace of the **Voss Drive ("Torch Drive")** during the Isolation.
 
 ### Major Foreign Enclaves
 

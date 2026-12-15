@@ -146,6 +146,12 @@ When they eventually ventured beyond their systems and encountered others, the E
 
 Because of this, the Ethife hold pacts with most civilized systems in the galaxy, allowing them to operate their own facilities within territory controlled by other factions. The only major exception is the Ombra.
 
+### The Voss Drive
+
+Isolation also bred quiet ingenuity. With gas-giant fuel infrastructure ruined across much of settled space—and surviving systems hesitant to burn scarce reserves on uncertain journeys into the dark—long-range sub-light travel became prohibitively expensive. In the 2740s, working out of the Merope Scientific Vault in Ethife space, physicist Elena Voss solved the problem from the opposite end of the rocket equation.
+
+Rather than pushing fusion-ion engines harder, Voss designed a magnetic-nozzle plasma torch catalyzed by trace streams of bred antimatter—officially the **Voss Drive**, though spacers quickly nicknamed it the **Torch Drive**. By superheating hydrogen reaction mass to extreme exhaust velocities, it slashed the propellant required for long-haul voyages. The trade-off was steep: waste-heat limits kept its thrust modest—closer to the old Miller Drive than the high-G Harris Drive—and chilling its superconducting coils, stabilizing magnetic containment, and decanting antimatter into the feed manifold required roughly twelve hours of spin-up before ignition. Strictly void-only and blazingly visible on thermal and radiation sensors once lit, the Voss Drive never replaced the Harris Drive in combat or atmospheric flight. Yet when the Ethife re-established contact with neighboring powers in the 2800s, the technology spread rapidly, transforming deep-space hauling, gate-ship deployment, and long-range exploration—even as most governments placed antimatter production and possession under strict licensing to keep the fuel from being weaponized.
+
 ### Primus Vexillarius (The Ombra)
 
 Not every normal-space war fleet stood down upon finding its home faction gone. One battlefleet—known as *Primus Vexillarius*, and later feared across known space as the Ombra—was left stranded in a desolate star system when the gate network collapsed. Critically low on fuel, with damaged drives and failing cryostasis bays, the fleet nevertheless committed to reaching the nearest inhabited system under sub-light coasting burns. The voyage stretched to more than a century.
