@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.9.2 (2026-12-15)
+
+#### Documentation
+
+- lore: add Voss Drive (Torch Drive) history and technology (d3051e2)
+
 ### 1.9.1 (2026-12-14)
 
 #### Misc
