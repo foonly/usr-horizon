@@ -4,7 +4,11 @@
 
 ### The Colonization
 
-In the early 2100s, mankind started colonizing the solar system. The first city was built on Mars, and permanent bases were established on Jupiter's moons. By 2147, the first signal returned from a man-made probe sent to Alpha Centauri after 78 years of travel, powered by ion drive technology.
+In the early 2100s, mankind started colonizing the solar system. Powered by the first commercial fusion grids on Earth and Mars, permanent cities took root on the Martian surface and research stations were established on Jupiter's moons. By 2147, the first signal returned from a man-made probe sent to Alpha Centauri after 78 years of travel, powered by ion drive technology.
+
+### Compact Fusion
+
+While early fusion plants were massive planetary installations, a series of magnetic-confinement breakthroughs in the **2150s** finally produced **compact deuterium–helium-3 fusion reactors** small and reliable enough to mount inside spacecraft and orbital habitats. Compact fusion transformed solar-system economics overnight: vessels no longer relied on bulky solar arrays or hazardous fission cores, and demand for helium-3 ignited a booming skimming and mining rush around Jupiter—directly spurring the expansion of the Jovian colonies and high-volume outer-system shipping.
 
 ### The Ion Drive
 

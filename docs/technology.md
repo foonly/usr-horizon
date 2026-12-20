@@ -7,7 +7,9 @@ Technology in Horizon sits in a grounded, practical space: interstellar Jump Gat
 ## Interstellar Travel & Jump Gates
 
 ### Hollenbach Gates (Jump Gates)
-First demonstrated in 2387 by Mary Hollenbach's team in a close binary dwarf-star system, Jump Gates use immense stellar gravitational gradients to stabilize an artificial wormhole between two paired gates. Transit through a linked gate is effectively instantaneous. Because gates must be anchored deep inside a star's gravity well, however, ships and radio signals must still cross normal space between habitable planets and their local gate—creating typical one-way interstellar communication delays of 15 to 30 minutes.
+First demonstrated in 2387 by Mary Hollenbach's team in a close binary dwarf-star system, Jump Gates use immense stellar gravitational gradients to stabilize an artificial wormhole between two paired gates. Transit through a linked gate is effectively instantaneous, though operational realities still shape interstellar travel:
+- **Gravity-Well Approaches:** Because gates must be anchored deep inside a star's gravity well, ships cannot jump straight from planet to planet. Every voyage involves hours or days of normal-space transit inward to the local gate queue and outward again on arrival—and creates typical one-way interstellar communication delays of 15 to 30 minutes per jump.
+- **Transit Experience & Cooldown:** Before entering the aperture, a vessel spools up its Jump Core—drawing heavy reactor power and briefly flaring on thermal sensors—to wrap the hull in a neutralizing field. Crews typically experience the crossing as a sharp, momentary flash of vertigo or a metallic taste, followed by a mandatory core cooldown before the ship can jump again.
 
 ### Jump Cores & Core Classes
 Originally dubbed the "Pogge Field Generator" by its inventor Evan Pogge in the early 2400s, the Jump Core generates a complex neutralizing field around a vessel during wormhole transit. Without a Jump Core, matter sent through a Jump Gate is pulverized into fine dust (a quirk still exploited by mining operations to ship raw bulk minerals). With a Jump Core, intact ships and living crews can jump safely.
@@ -19,7 +21,7 @@ Jump Cores are certified into **four standardized classes** representing the max
 - **Class 3:** Star-to-black-hole long-range corridors.
 - **Class 4:** Direct black-hole-to-black-hole inter-cluster leaps.
 
-A core's class is a **guaranteed safety threshold**, not an absolute wall: pushing a Class 1 core through a short Class 2 lane will *probably* see the ship survive with elevated core stress, whereas jumping far above rating risks catastrophic field collapse.
+A core's class is a **guaranteed safety threshold**, not an absolute wall: pushing a Class 1 core through a short Class 2 lane will *probably* see the ship survive—often with violent structural shuddering, blown capacitors, or a burned-out core on the far side—whereas jumping far above rating risks catastrophic field collapse.
 
 ### Gate-Ships
 Unmanned, ready-built vessels dispatched through normal space to uncharted star systems. Upon arriving after years or decades of sub-light transit, a gate-ship erects a receiving Jump Gate—instantly bringing the new system into the network.
@@ -35,13 +37,23 @@ Every Jump Gate is engineered under Archos Foundation protocols so that any ship
 ## Propulsion & Power
 
 ### Fusion Power & Fuel Infrastructure
-Compact fusion reactors power starships, orbital habitats, and planetary grids across known space, fueled primarily by deuterium and helium-3 harvested from gas giants by atmospheric skimmer fleets and orbital siphon arrays.
+First commercialized on planets in the early 2100s and miniaturized for spacecraft in the **2150s**, compact **deuterium–helium-3 fusion reactors** are the universal powerplant of Horizon—driving everything from atmospheric corvettes and dreadnoughts to orbital cities and Jump Gate infrastructure. Fuel is harvested primarily by atmospheric skimmer fleets and orbital siphon arrays operating over gas giants.
+
+In everyday operations, fusion reactors impose three practical rules on starship crews:
+- **Power Is Abundant; Heat & Propellant Are Not:** Fusion fuel is extraordinarily energy-dense, so ships rarely run out of raw electrical power. Instead, **reaction mass** (the propellant ejected by drives) and **waste-heat rejection** are the true limits on endurance and combat performance.
+- **Radiators & Combat Heat Sinks:** In normal flight, ships bleed waste heat through wide radiator arrays that glow brightly on thermal sensors. During battle or stealth coasting, warships retract or shut down their vulnerable radiators and dump reactor heat into internal **thermal heat sinks**—giving captains a strict tactical clock before the ship overheats and must throttle back or vent.
+- **Fail-Safe Quenching:** Unlike pulp sci-fi "warp cores," a battle-damaged fusion reactor does not detonate like a nuclear bomb. Breaching magnetic containment instantly quenches the plasma reaction—though ruptured coolant lines, exploding capacitors, or sudden power loss can still gut an engineering deck and leave a vessel drifting dark.
 
 ### Ion Drives & The Miller Drive
-Early solar colonization relied on low-thrust ion propulsion. In 2193, Edward Miller's breakthrough **Miller Drive** delivered high-thrust, high-efficiency ion acceleration, enabling interstellar voyages within a single lifetime. Because propellant mass remains a fundamental constraint, sub-light ships follow burn-coast-decelerate flight profiles rather than accelerating continuously.
+Early solar colonization relied on low-thrust ion propulsion. In 2193, Edward Miller's breakthrough **Miller Drive** delivered high-thrust, high-efficiency ion acceleration, enabling interstellar voyages within a single lifetime. Because propellant mass remains a fundamental constraint, sub-light ships follow burn-coast-decelerate flight profiles rather than accelerating continuously. While long superseded on warships and premier freighters, rugged Miller-descended ion drives remain common on cheap orbital tugs, utility barges, and budget local haulers that cannot justify Harris-drive maintenance or licensed Voss antimatter.
 
 ### The Harris Drive
-Developed during the early stages of the Great War by physicist Matthew Harris, the **Harris Drive** completely redesigned ion propulsion—delivering dramatically higher thrust while achieving **50 times the fuel efficiency** (thrust per unit of propellant weight) and operating reliably inside planetary atmospheres. This made surface-launched atmospheric warships (**corvettes**) viable while true capital ships remained strictly void-only.
+Developed during the early stages of the Great War by physicist Matthew Harris, the **Harris Drive** completely redesigned ion propulsion—delivering dramatically higher thrust while achieving **50 times the fuel efficiency** (thrust per unit of propellant weight) and operating reliably inside planetary atmospheres.
+
+Its operational profile makes it the universal combat and tactical workhorse of 3050:
+- **High-G & Atmospheric Capable:** Delivers brisk multi-G combat acceleration and functions cleanly in thick atmospheres, making surface-launched **corvettes**, heavy dropships, and orbital shuttles viable while larger capital hulls remain strictly void-only.
+- **Instant Ignition:** Unlike the Voss Drive's 12-hour spin-up, a Harris Drive lights from standby in seconds—essential for evasive maneuvers, ambushes, docking, and emergency escapes.
+- **Reaction-Mass Hungry:** Even with its huge leap over early ion drives, sustained high-G Harris burns chew through propellant quickly. Long-range vessels therefore pair Harris Drives for combat and terminal maneuvering with Voss Drives for efficient deep-space cruising.
 
 ### The Voss Drive ("Torch Drive")
 Developed during the Isolation in the 2740s by Ethife physicist Elena Voss at the Merope Scientific Vault, the **Voss Drive**—universally nicknamed the **Torch Drive**—is an antimatter-catalyzed plasma torch built for efficient long-range void transit. Rather than burning pure antimatter, it injects microgram-scale streams of bred antimatter into magnetically confined hydrogen reaction mass, achieving far higher exhaust velocities than conventional ion drives and dramatically reducing propellant mass requirements on long-haul burns.
@@ -62,7 +74,11 @@ Horizon has **no gravity plating and no inertial dampeners**. Gravity aboard shi
 Because crews feel every fraction of acceleration, warships rely on gimbaled **crash couches** during combat burns. For extreme sustained high-G maneuvers aboard specialized craft, crews submerge inside **inertial tanks filled with breathable oxygenated liquid**, dramatically raising the G-forces a human body can survive.
 
 ### Cryostasis
-Pioneered by Meng Huang in the 2500s, reliable long-term **cryopods** place human passengers into deep metabolic suspension for years or decades with minimal biological wear. Cryostasis makes manned sub-light survey missions, long-range colonization, and military cryo-reserve vaults practical without requiring generation-ship habitats.
+Pioneered by Meng Huang in the 2500s, reliable long-term **cryopods** place human passengers into deep metabolic suspension for years or decades with minimal biological wear, making manned sub-light survey missions, long-range colonization, and military cryo-reserve vaults practical without generation-ship habitats.
+
+In practice, cryostasis is routine but never effortless:
+- **Prep & Thaw Cycles:** Entering or waking from cryo takes several hours of chemical preparation and monitored warming. Rushed emergency thaws leave crews hit with severe **"cryo-sickness"**—disorientation, nausea, muscle weakness, and vascular strain that can take a full day to shake off.
+- **Low Draw, High Maintenance:** Modern pods sip minimal reactor power under Hanson-compliant automated medical monitors, but long-term reliability depends on fresh cryoprotectants and regular seal checks. Cheap frontier pods or century-long unmaintained drifts—such as the early Ombra voyage—carry a real risk of lethal pod failure.
 
 ### Mobile Agricultural Arrays
 Pioneered by asteroid-belt mining colonies before the Great War, mobile agricultural stations follow elliptical orbits cycling between a star's Goldilocks zone and outer asteroid belts—simulating natural seasons to maximize food yields in planetless systems.
