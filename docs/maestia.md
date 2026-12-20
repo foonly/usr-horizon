@@ -20,6 +20,8 @@ Unlike the expansionist Federation or the predatory Ombra, Maestia has little in
 
 This restraint should never be mistaken for pacifism. Maestians regard martial prowess as the ultimate measure of a people's worth. Even when shooting wars have erupted with neighboring systems in the past, Maestia harbors no lasting resentment afterward—respecting any adversary that fights with discipline and resolve. By 3050, however, the relentless approach of the Ombra along the eastern border has placed the Empire on quiet, steely war footing.
 
+Even so, Maestia has deliberately kept its eastern jump corridor open—jointly paying the Archos Foundation with Primus Vexillarius to realign both border gates onto **Limes**, an empty, resource-less brown dwarf tucked off the direct line between `Titan Forge` and Ombra-held `Acrab`. To the Noble Houses, unilaterally shutting a gate would be both a formal act of war under Archos law and an unthinkable display of fear; worse, it would blind Maestia to Ombra fleet movements for years and invite the normal-space sleeper fleets the Empire remembers fighting during the Isolation. Keeping the corridor open through **Limes** pins the Ombra to a predictable chokepoint under `Citadel Monitor` guns—while allowing pragmatic Noble Houses to quietly purchase cheap bulk industrial feedstocks across the Archos-run neutral *Arbitrage Concourse* dividing Maestia's *Pale Crown Wing* from the Ombra's *Vexillum Wing* aboard **Limes Station**.
+
 ## The Five Core Systems
 
 During the Apocalypse of 2679, Maestia shut down its external gates in time to preserve its five inner systems—losing eight outer colonies but emerging with its core industry and society unbroken.
@@ -37,7 +39,7 @@ A high-security industrial system centered on the violently volcanic **Aegis Vol
 Home to the arid mining world of **Gemma** (0.8G, pop. 780 million) and massive `Orbital Refinery` platforms. Famous across known space for its exquisite gemstones and luxury exports, Corona is equally vital to the Imperial military: its high-purity crystalline minerals supply precision optics for Maestian targeting arrays and point-defense laser systems.
 
 ### Titan Forge
-The Empire's supreme military-industrial bastion, built around the colossal green gas giant **Titan Giant**, whose atmosphere feeds the `Imperial Isotope Siphon` and the sprawling `Royal Heavy Shipyards`. Historically linked to neutral Ethife Prime for specialist trade, Titan Forge has recently become Maestia's tense eastern frontline—sitting just one jump away from Ombra-held **Acrab** (`Border Watch`).
+The Empire's supreme military-industrial bastion, built around the colossal green gas giant **Titan Giant**, whose atmosphere feeds the `Imperial Isotope Siphon` and the sprawling `Royal Heavy Shipyards`. Historically linked to neutral Ethife Prime for specialist trade, Titan Forge has recently become Maestia's tense eastern frontline—connected via the intentionally barren neutral brown-dwarf buffer of **Limes** (anchored by the tripartite **Limes Station**) to Ombra-held **Acrab** (`Border Watch`).
 
 ## The Imperial Navy
 
