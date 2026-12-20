@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Signal Jammer
+type: item
+_id: HzGenJmr00000008
+img: modules/usr-horizon/assets/Signal%20Jammer.webp
+system:
+  weight: 4
+  description: >-
+    <p>A portable wide-band electronic warfare transceiver that floods local
+    radio, drone control, and wireless telemetry channels with directional noise.
+    Blocks unshielded comms and micro-drones within roughly 50 meters, though
+    its RF output is immediately obvious to active sensor sweeps.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenJmr00000008'

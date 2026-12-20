@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Tactical Limb Guards
+type: armor
+_id: HzArmLmb00000009
+img: modules/usr-horizon/assets/Tactical%20Limb%20Guards.webp
+system:
+  weight: 10
+  description: >-
+    <p>Articulated composite vambraces, pauldrons, and greaves strapped over
+    tactical fatigues or spacer coveralls. Commonly worn alongside an Armored
+    Vest to protect extremities during urban combat or shipboard raids.</p>
+  formula: ''
+  equipped: false
+  cover: 3
+  impact: 3
+  deflectDie: d6
+  deflectBonus: 1
+  locations:
+    head: false
+    torso: false
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmLmb00000009'

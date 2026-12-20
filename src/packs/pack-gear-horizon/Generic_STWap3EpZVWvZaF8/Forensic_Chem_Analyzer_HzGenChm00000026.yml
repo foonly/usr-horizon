@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Forensic Chem-Analyzer
+type: item
+_id: HzGenChm00000026
+img: icons/svg/item-bag.svg
+system:
+  weight: 3
+  description: >-
+    <p>A pocket mass-spectrometer and swab-sampling unit carried by customs
+    inspectors, field medics, and corporate investigators. Rapidly identifies
+    poisons, explosive residues, illicit drugs, exotic alloys, and biological
+    contaminants against a local chemical library.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenChm00000026'

@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Thermal / Low-Light Visor
+type: item
+_id: HzGenOpt00000004
+img: modules/usr-horizon/assets/Thermal%20Low-Light%20Visor.webp
+system:
+  weight: 1
+  description: >-
+    <p>Compact multi-spectrum goggles or helmet-rail optics combining starlight
+    amplification with passive thermal imaging. Allows clear vision in total
+    darkness, smoke, and dust, and helps spot unbaffled heat signatures in
+    corridors or wilderness terrain.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenOpt00000004'

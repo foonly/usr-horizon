@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Ablative Anti-Laser Suit
+type: armor
+_id: HzArmAbl00000006
+img: modules/usr-horizon/assets/Ablative%20Anti-Laser%20Suit.webp
+system:
+  weight: 26
+  description: >-
+    <p>A reflective ceramic-foil and thermal-dispersive composite suit
+    engineered to scatter directed-energy beams. Favored by strike teams
+    operating against Maestian optical-laser troops and station security; grants
+    an additional +3 deflection bonus against laser weapons.</p>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 2
+  deflectDie: d4
+  deflectBonus: 3
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmAbl00000006'

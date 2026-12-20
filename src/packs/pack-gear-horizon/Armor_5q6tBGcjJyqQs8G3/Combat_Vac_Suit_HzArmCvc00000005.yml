@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Combat Vac-Suit
+type: armor
+_id: HzArmCvc00000005
+img: modules/usr-horizon/assets/Combat%20Vac-Suit.webp
+system:
+  weight: 32
+  description: >-
+    <p>A reinforced zero-G pressure suit built for naval security, marine
+    boarding crews, and drop-shuttle pilots. Pairs puncture-resistant ballistic
+    composite layers with a 12-hour oxygen reserve, integrated magnetic boots,
+    encrypted suit radio, and a compact cold-gas maneuvering harness.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 3
+  deflectDie: d4
+  deflectBonus: 4
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmCvc00000005'

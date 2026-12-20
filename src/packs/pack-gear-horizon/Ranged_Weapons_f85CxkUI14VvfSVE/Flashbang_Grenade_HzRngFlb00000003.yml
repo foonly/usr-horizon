@@ -1,0 +1,38 @@
+folder: f85CxkUI14VvfSVE
+name: Flashbang Grenade
+type: ranged
+_id: HzRngFlb00000003
+img: modules/usr-horizon/assets/Flashbang%20Grenade.webp
+system:
+  weight: 1
+  description: >-
+    <p>A non-lethal stun munition that detonates with a blinding magnesium flash
+    and concussive blast wave. Standard breaching gear for marine boarding teams
+    and station security looking to disorient targets without risking hull or
+    console damage.</p>
+  formula: ''
+  equipped: false
+  damage: 2
+  specialization: thrown
+  accuracy: 2
+  penetration: 0
+  lethalityModifier: 0
+  shots: 1
+  reload: 1
+  ammo: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzRngFlb00000003'

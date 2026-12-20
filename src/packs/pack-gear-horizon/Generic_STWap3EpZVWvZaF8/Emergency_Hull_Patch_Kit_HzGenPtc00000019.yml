@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Emergency Hull Patch Kit
+type: item
+_id: HzGenPtc00000019
+img: icons/svg/item-bag.svg
+system:
+  weight: 6
+  description: >-
+    <p>A pressurized canister of rapid-curing structural polymer foam paired
+    with magnetic composite seal plates and adhesive vacuum tape. Essential
+    damage-control gear aboard starships and stations for plugging hull
+    punctures and halting explosive decompression in seconds.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenPtc00000019'

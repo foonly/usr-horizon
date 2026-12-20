@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Multi-Spectrum Bioscanner
+type: item
+_id: HzGenBio00000016
+img: icons/svg/item-bag.svg
+system:
+  weight: 2
+  description: >-
+    <p>A rugged handheld environmental wand and radiation dosimeter standard for
+    colonial survey teams. Measures atmospheric composition, toxic particulates,
+    ionizing radiation, local gravity, and basic microbial or xenobiological
+    signatures.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenBio00000016'

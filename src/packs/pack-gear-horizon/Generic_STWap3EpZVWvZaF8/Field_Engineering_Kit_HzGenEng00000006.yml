@@ -1,0 +1,33 @@
+folder: STWap3EpZVWvZaF8
+name: Field Engineering Kit
+type: item
+_id: HzGenEng00000006
+img: icons/svg/item-bag.svg
+system:
+  weight: 12
+  description: >-
+    <p>A ruggedized satchel of insulated hand tools, a compact micro-welding
+    torch, diagnostic multimeter, light sealant patches, and spare bypass
+    cabling. Standard issue for shipboard technicians, mechanics, and combat
+    engineers performing routine repairs and field maintenance—lighter-duty than
+    a dedicated hull breach kit or heavy cutting lance, but far more
+    versatile.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenEng00000006'

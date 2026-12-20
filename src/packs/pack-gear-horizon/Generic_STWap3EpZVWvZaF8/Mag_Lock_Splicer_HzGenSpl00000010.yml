@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Mag-Lock Splicer
+type: item
+_id: HzGenSpl00000010
+img: icons/svg/item-bag.svg
+system:
+  weight: 2
+  description: >-
+    <p>A compact diagnostic induction and signal-bypass deck with magnetic
+    interface leads. Used by security specialists, salvagers, and infiltrators
+    to override electronic door locks, cargo clamps, and station access
+    terminals.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenSpl00000010'

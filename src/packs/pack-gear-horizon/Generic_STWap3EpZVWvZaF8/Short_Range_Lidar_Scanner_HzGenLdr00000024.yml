@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Short-Range Lidar Scanner
+type: item
+_id: HzGenLdr00000024
+img: icons/svg/item-bag.svg
+system:
+  weight: 3
+  description: >-
+    <p>A handheld or tripod-mounted active lidar and acoustic vibration mapper.
+    Builds real-time 3D wireframes of dark corridors, asteroid tunnels, and
+    smoke-filled compartments while flagging moving contacts within 40 meters
+    (though active laser sweeps can be detected by opposing sensors).</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenLdr00000024'

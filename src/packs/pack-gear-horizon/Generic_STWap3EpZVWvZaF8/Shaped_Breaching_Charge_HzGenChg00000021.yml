@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Shaped Breaching Charge
+type: item
+_id: HzGenChg00000021
+img: icons/svg/item-bag.svg
+system:
+  weight: 3
+  description: >-
+    <p>A flexible magnetic strip of directional linear-shaped explosive with a
+    remote detonator. Calibrated to shear hinges, locks, and interior blast
+    doors inward without risking structural rupture to adjacent pressure
+    bulkheads.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenChg00000021'

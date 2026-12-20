@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Sealed Tactical Helmet
+type: armor
+_id: HzArmHlm00000008
+img: icons/svg/shield.svg
+system:
+  weight: 7
+  description: >-
+    <p>A fully enclosed composite helmet with an armored HUD visor, encrypted
+    tactical comm, and environmental rebreather collar. Designed to pair with
+    plate vests and unsealed armor kits when operating in smoky, toxic, or
+    heavy-fire environments.</p>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 4
+  deflectDie: d4
+  deflectBonus: 4
+  locations:
+    head: true
+    torso: false
+    arms: false
+    legs: false
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmHlm00000008'

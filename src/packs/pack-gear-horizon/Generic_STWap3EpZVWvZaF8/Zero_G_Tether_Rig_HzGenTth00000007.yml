@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Zero-G Tether Rig
+type: item
+_id: HzGenTth00000007
+img: modules/usr-horizon/assets/Zero-G%20Tether%20Rig.webp
+system:
+  weight: 3
+  description: >-
+    <p>A hip-mounted motorized winch spooled with 30 meters of high-tensile
+    carbon-weave line and an electromagnetic anchor grapple. Essential for
+    exterior hull traverses, microgravity boarding maneuvers, and arresting
+    uncontrolled drift.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenTth00000007'

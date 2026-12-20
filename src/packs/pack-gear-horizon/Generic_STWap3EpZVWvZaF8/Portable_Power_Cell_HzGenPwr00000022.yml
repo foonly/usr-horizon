@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Portable Power Cell
+type: item
+_id: HzGenPwr00000022
+img: icons/svg/item-bag.svg
+system:
+  weight: 5
+  description: >-
+    <p>A heavy-duty rechargeable high-density capacitor brick fitted with
+    universal military and industrial leads. Used to jump-start dead airlocks
+    and ship consoles, power remote field equipment, or recharge depleted laser
+    weapon power cells.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenPwr00000022'

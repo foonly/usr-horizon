@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Cold Crypto-Cash Token
+type: item
+_id: HzGenCry00000012
+img: icons/svg/item-bag.svg
+system:
+  weight: 0.2
+  description: >-
+    <p>A hardened, tamper-evident cryptographic key fob holding bearer-bound
+    funds off the standard banking ledger. Transfers require a direct two-way
+    re-keying handshake on the spot, making it the preferred medium for discreet
+    frontier trade and underworld deals.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenCry00000012'

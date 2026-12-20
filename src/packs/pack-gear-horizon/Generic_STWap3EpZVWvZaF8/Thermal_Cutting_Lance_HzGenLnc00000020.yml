@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Thermal Cutting Lance
+type: item
+_id: HzGenLnc00000020
+img: icons/svg/item-bag.svg
+system:
+  weight: 9
+  description: >-
+    <p>A heavy-duty industrial plasma cutting wand fed by a replaceable
+    high-density fuel and power cartridge. Capable of slicing cleanly through
+    jammed airlocks, reinforced cargo bulkheads, hull plating, or vault doors
+    during salvage and forced boarding operations.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenLnc00000020'

@@ -1,0 +1,40 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Stealth Suit
+type: armor
+_id: HzArmSth00000004
+img: modules/usr-horizon/assets/Stealth%20Suit.webp
+system:
+  weight: 22
+  description: >-
+    <p>A matte-composite infiltration suit lined with passive thermal baffling,
+    internal heat-sink cells, and noise-dampening flex joints. Masks optical and
+    infrared signatures during covert reconnaissance and boarding operations
+    until its heat sink saturates, while providing reliable light-arms
+    protection.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 2
+  deflectDie: d4
+  deflectBonus: 3
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmSth00000004'

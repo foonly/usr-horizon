@@ -1,0 +1,41 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Armor Suit
+type: armor
+_id: HzArmSut00000003
+img: modules/usr-horizon/assets/Armor%20Suit.webp
+system:
+  weight: 45
+  description: >-
+    <p>A lighter, vacuum-sealed combat suit built for mobility over total
+    enclosure. Reinforces vital torso and cranial zones with heavy
+    ceramic-composite plating while keeping joints and limbs slim and
+    articulated—delivering near heavy-exoshell deflection on plated sections
+    while remaining agile enough for extended patrols and shipboard boarding
+    actions.</p>
+  formula: ''
+  equipped: false
+  cover: 5
+  impact: 4
+  deflectDie: d6
+  deflectBonus: 5
+  locations:
+    head: true
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmSut00000003'

@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: ID / Biometric Spoof Kit
+type: item
+_id: HzGenSpf00000013
+img: icons/svg/item-bag.svg
+system:
+  weight: 2
+  description: >-
+    <p>A slim covert case containing synthetic dermal fingerprint overlays,
+    patterned retinal contact lenses, hair-pigment sprays, and blank transit
+    chits with a micro-encoder. Built to help operatives slip past routine
+    station customs and corporate checkpoints.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenSpf00000013'

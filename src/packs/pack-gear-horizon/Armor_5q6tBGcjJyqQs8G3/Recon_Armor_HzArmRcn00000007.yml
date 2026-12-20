@@ -1,0 +1,39 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Recon Armor
+type: armor
+_id: HzArmRcn00000007
+img: modules/usr-horizon/assets/Recon%20Armor.webp
+system:
+  weight: 28
+  description: >-
+    <p>Unsealed lightweight composite plates mounted over breathable ballistic
+    weave. Built for planetary scouts, frontier rangers, and rapid-response
+    squads who prioritize speed, endurance, and heat dissipation over vacuum
+    sealing.</p>
+  formula: ''
+  equipped: false
+  cover: 4
+  impact: 3
+  deflectDie: d6
+  deflectBonus: 2
+  locations:
+    head: false
+    torso: true
+    arms: true
+    legs: true
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmRcn00000007'

@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Orbital Distress Beacon
+type: item
+_id: HzGenBcn00000017
+img: icons/svg/item-bag.svg
+system:
+  weight: 3
+  description: >-
+    <p>A waterproof, vacuum-rated emergency transponder with a telescoping
+    high-gain antenna and intense optical strobe. Broadcasts a standardized
+    distress squawk and local coordinates strong enough to be picked up by
+    vessels in high orbit for 72 hours.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenBcn00000017'

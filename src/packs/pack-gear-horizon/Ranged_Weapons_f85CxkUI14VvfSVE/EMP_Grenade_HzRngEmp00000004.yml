@@ -1,0 +1,37 @@
+folder: f85CxkUI14VvfSVE
+name: EMP Grenade
+type: ranged
+_id: HzRngEmp00000004
+img: icons/svg/lightning.svg
+system:
+  weight: 1
+  description: >-
+    <p>A localized electromagnetic pulse charge designed to overload unshielded
+    electronics, disable scout drones, disrupt optical HUDs, and scramble local
+    comms or mag-locks without causing structural blast damage.</p>
+  formula: ''
+  equipped: false
+  damage: 3
+  specialization: thrown
+  accuracy: 2
+  penetration: 0
+  lethalityModifier: 0
+  shots: 1
+  reload: 1
+  ammo: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzRngEmp00000004'

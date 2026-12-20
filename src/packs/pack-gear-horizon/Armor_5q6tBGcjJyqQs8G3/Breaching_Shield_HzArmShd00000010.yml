@@ -1,0 +1,38 @@
+folder: 5q6tBGcjJyqQs8G3
+name: Breaching Shield
+type: armor
+_id: HzArmShd00000010
+img: modules/usr-horizon/assets/Breaching%20Shield.webp
+system:
+  weight: 18
+  description: >-
+    <p>A heavy curved ceramic-composite ballistic shield fitted with an armored
+    viewport and sidearm notch. Carried at the front of corridor-clearing and
+    orbital boarding stacks to absorb rifle and automatic fire.</p>
+  formula: ''
+  equipped: false
+  cover: 3
+  impact: 5
+  deflectDie: d4
+  deflectBonus: 8
+  locations:
+    head: false
+    torso: true
+    arms: true
+    legs: false
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzArmShd00000010'

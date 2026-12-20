@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Filtration Canteen & Rations
+type: item
+_id: HzGenRat00000018
+img: icons/svg/item-bag.svg
+system:
+  weight: 4
+  description: >-
+    <p>A closed-loop nanofilter water canteen paired with five days of
+    vacuum-sealed high-calorie nutrient bars and electrolyte packets. Capable of
+    purifying brackish, chemical-tainted, or alien-microbe water into safe
+    drinking supply on frontier expeditions.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenRat00000018'

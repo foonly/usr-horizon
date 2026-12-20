@@ -1,0 +1,38 @@
+folder: f85CxkUI14VvfSVE
+name: Combat Shotgun
+type: ranged
+_id: HzRngShg00000001
+img: modules/usr-horizon/assets/Combat%20Shotgun.webp
+system:
+  weight: 8
+  description: >-
+    <p>A rugged semi-automatic tactical shotgun prized for shipboard boarding
+    actions and close-quarters corridor clearing. Delivers devastating kinetic
+    impact against lightly armored targets while minimizing the risk of
+    over-penetrating sensitive hull bulkheads.</p>
+  formula: ''
+  equipped: false
+  damage: 8
+  specialization: shotguns
+  accuracy: 3
+  penetration: 1
+  lethalityModifier: 0
+  shots: 8
+  reload: 2
+  ammo: 8
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzRngShg00000001'

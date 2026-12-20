@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Fiber-Optic Scope
+type: item
+_id: HzGenFbr00000011
+img: icons/svg/item-bag.svg
+system:
+  weight: 1
+  description: >-
+    <p>A two-meter flexible fiber-optic camera snake with a low-light micro-lens
+    and silent wireless feed to a Personal Comm or helmet visor. Allows scouts
+    and breachers to inspect behind sealed bulkheads, vents, and cargo doors
+    without risking a drone.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenFbr00000011'

@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Trauma Stim-Injector
+type: item
+_id: HzGenStm00000009
+img: icons/svg/item-bag.svg
+system:
+  weight: 1
+  description: >-
+    <p>A single-use pressurized auto-injector loaded with rapid-acting
+    hemostatic agents, shock stabilizers, and neural pain blockers. Can be
+    punched directly through suit seals or armor ports to keep a critically
+    wounded operative moving until proper medical care is available.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenStm00000009'

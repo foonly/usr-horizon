@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Micro-Transponder
+type: item
+_id: HzGenTrk00000014
+img: icons/svg/item-bag.svg
+system:
+  weight: 0.2
+  description: >-
+    <p>A thumb-sized magnetic homing beacon that clings securely to ship hulls,
+    cargo containers, or vehicles. Emits a low-power encrypted burst signal
+    trackable across a city, station, or nearby orbital lane for up to two
+    weeks.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenTrk00000014'

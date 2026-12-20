@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: EVA Thruster Pack
+type: item
+_id: HzGenThr00000023
+img: icons/svg/item-bag.svg
+system:
+  weight: 16
+  description: >-
+    <p>A clip-on cold-gas manned maneuvering unit compatible with standard
+    vac-suits and sealed combat armor. Provides six-axis microgravity thrust
+    via hand-controller grips for exterior hull repair, asteroid prospecting,
+    and ship-to-ship boarding leaps.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797803612000
+  modifiedTime: 1797803612000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenThr00000023'

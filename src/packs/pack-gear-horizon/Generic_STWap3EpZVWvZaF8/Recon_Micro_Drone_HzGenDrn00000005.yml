@@ -1,0 +1,31 @@
+folder: STWap3EpZVWvZaF8
+name: Recon Micro-Drone
+type: item
+_id: HzGenDrn00000005
+img: modules/usr-horizon/assets/Recon%20Micro-Drone.webp
+system:
+  weight: 3
+  description: >-
+    <p>A palm-sized, Hanson-compliant semi-autonomous scout drone equipped with
+    whisper-quiet ducted rotors (plus micro-thrusters for zero-G corridors),
+    optical/thermal cameras, and an encrypted short-range relay linked to a
+    Personal Comm or helmet HUD.</p>
+  formula: ''
+  equipped: false
+  quantity: 1
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.365'
+  systemId: usr
+  systemVersion: 1.6.0
+  createdTime: 1797784445000
+  modifiedTime: 1797784445000
+  lastModifiedBy: KuxmnlNfOKojH0gZ
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!HzGenDrn00000005'
