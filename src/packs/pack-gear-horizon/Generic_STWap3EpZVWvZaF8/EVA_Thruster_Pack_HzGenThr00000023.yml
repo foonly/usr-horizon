@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: EVA Thruster Pack
 type: item
 _id: HzGenThr00000023
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/EVA%20Thruster%20Pack.webp
 system:
   weight: 16
   description: >-

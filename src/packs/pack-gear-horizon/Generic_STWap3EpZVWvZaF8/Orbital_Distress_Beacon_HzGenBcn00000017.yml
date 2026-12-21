@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Orbital Distress Beacon
 type: item
 _id: HzGenBcn00000017
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Orbital%20Distress%20Beacon.webp
 system:
   weight: 3
   description: >-

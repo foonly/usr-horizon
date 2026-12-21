@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Short-Range Lidar Scanner
 type: item
 _id: HzGenLdr00000024
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Short-Range%20Lidar%20Scanner.webp
 system:
   weight: 3
   description: >-

@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Emergency Hull Patch Kit
 type: item
 _id: HzGenPtc00000019
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Emergency%20Hull%20Patch%20Kit.webp
 system:
   weight: 6
   description: >-

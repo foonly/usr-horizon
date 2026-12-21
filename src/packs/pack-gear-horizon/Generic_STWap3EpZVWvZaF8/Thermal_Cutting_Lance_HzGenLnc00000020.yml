@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Thermal Cutting Lance
 type: item
 _id: HzGenLnc00000020
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Thermal%20Cutting%20Lance.webp
 system:
   weight: 9
   description: >-

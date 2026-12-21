@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Pharm-Pack (Anti-Rad & Cryo-Meds)
 type: item
 _id: HzGenPhr00000025
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Pharm-Pack.webp
 system:
   weight: 2
   description: >-

@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Shaped Breaching Charge
 type: item
 _id: HzGenChg00000021
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Shaped%20Breaching%20Charge.webp
 system:
   weight: 3
   description: >-

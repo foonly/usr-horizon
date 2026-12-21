@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Forensic Chem-Analyzer
 type: item
 _id: HzGenChm00000026
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Forensic%20Chem-Analyzer.webp
 system:
   weight: 3
   description: >-

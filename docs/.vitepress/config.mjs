@@ -8,6 +8,9 @@ export default defineConfig({
 	lastUpdated: true,
 
 	head: [
+		["link", { rel: "icon", type: "image/x-icon", href: "/favicon.ico" }],
+		["link", { rel: "icon", type: "image/png", sizes: "64x64", href: "/favicon.png" }],
+		["link", { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" }],
 		["meta", { name: "theme-color", content: "#0b1120" }],
 		["meta", { property: "og:title", content: "Horizon — USR Sci-Fi Setting" }],
 		[

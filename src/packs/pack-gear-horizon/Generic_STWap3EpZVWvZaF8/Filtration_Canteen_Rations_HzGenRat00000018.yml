@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Filtration Canteen & Rations
 type: item
 _id: HzGenRat00000018
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Filtration%20Canteen%20Rations.webp
 system:
   weight: 4
   description: >-
