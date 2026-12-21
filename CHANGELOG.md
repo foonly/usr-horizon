@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.10.0 (2026-12-21)
+
+#### Features
+
+- docs: add image lightbox to gear catalog (7c40dec)
+- assets: add equipment icons and update item references (478feb6)
+- gear: add new armor suits, weapons, general gear, and icons (497efb8)
+
+#### Documentation
+
+- tech: expand on fusion, jump gates, and propulsion (037519d)
+- lore: expand faction and technical details (e9fdb05)
+
 ### 1.9.2 (2026-12-15)
 
 #### Documentation
