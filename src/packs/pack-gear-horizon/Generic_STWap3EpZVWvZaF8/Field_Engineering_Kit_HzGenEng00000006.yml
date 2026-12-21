@@ -4,7 +4,7 @@ type: item
 _id: HzGenEng00000006
 img: modules/usr-horizon/assets/Field%20Engineering%20Kit.webp
 system:
-  weight: 12
+  weight: 10
   description: >-
     <p>A ruggedized satchel of insulated hand tools, a compact micro-welding
     torch, diagnostic multimeter, light sealant patches, and spare bypass
@@ -12,7 +12,7 @@ system:
     engineers performing routine repairs and field maintenance—lighter-duty than
     a dedicated hull breach kit or heavy cutting lance, but far more
     versatile.</p>
-  formula: ''
+  formula: ""
   equipped: false
   quantity: 1
 effects: []
@@ -21,7 +21,7 @@ ownership:
   default: 0
 flags: {}
 _stats:
-  coreVersion: '14.365'
+  coreVersion: "14.365"
   systemId: usr
   systemVersion: 1.6.0
   createdTime: 1797784445000
@@ -30,4 +30,4 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-_key: '!items!HzGenEng00000006'
+_key: "!items!HzGenEng00000006"

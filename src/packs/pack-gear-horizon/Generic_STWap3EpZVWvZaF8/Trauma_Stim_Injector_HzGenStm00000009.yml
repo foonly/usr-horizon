@@ -4,13 +4,13 @@ type: item
 _id: HzGenStm00000009
 img: modules/usr-horizon/assets/Trauma%20Stim-Injector.webp
 system:
-  weight: 1
+  weight: .2
   description: >-
     <p>A single-use pressurized auto-injector loaded with rapid-acting
     hemostatic agents, shock stabilizers, and neural pain blockers. Can be
     punched directly through suit seals or armor ports to keep a critically
     wounded operative moving until proper medical care is available.</p>
-  formula: ''
+  formula: ""
   equipped: false
   quantity: 1
 effects: []
@@ -19,7 +19,7 @@ ownership:
   default: 0
 flags: {}
 _stats:
-  coreVersion: '14.365'
+  coreVersion: "14.365"
   systemId: usr
   systemVersion: 1.6.0
   createdTime: 1797784445000
@@ -28,4 +28,4 @@ _stats:
   compendiumSource: null
   duplicateSource: null
   exportSource: null
-_key: '!items!HzGenStm00000009'
+_key: "!items!HzGenStm00000009"
