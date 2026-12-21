@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.11.0 (2026-12-21)
+
+#### Features
+
+- gear: add final 9 equipment icons and Horizon site favicon (6a7f197)
+
+#### Bug Fixes
+
+- assets: update armor and vest webp icons (9588a7e)
+- gear: update weights and metadata for horizon items (49a01d6)
+
 ## 1.10.0 (2026-12-21)
 
 #### Features
