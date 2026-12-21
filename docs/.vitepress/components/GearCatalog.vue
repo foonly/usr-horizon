@@ -1,4 +1,5 @@
 <script setup>
+import { ref, onMounted, onBeforeUnmount } from "vue";
 import { data } from "../../equipment.data.mjs";
 
 const assetModules = import.meta.glob("../../../assets/*.webp", {
@@ -13,6 +14,31 @@ for (const [path, url] of Object.entries(assetModules)) {
 }
 
 const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null);
+
+const lightbox = ref(null);
+
+function openLightbox(item) {
+	const src = getIcon(item.imgFile);
+	if (!src) return;
+	lightbox.value = {
+		src,
+		name: item.name,
+		subtitle: item.specialization || item.locations || item.weightKg || "",
+	};
+}
+
+function closeLightbox() {
+	lightbox.value = null;
+}
+
+function onKeydown(e) {
+	if (e.key === "Escape" && lightbox.value) {
+		closeLightbox();
+	}
+}
+
+onMounted(() => window.addEventListener("keydown", onKeydown));
+onBeforeUnmount(() => window.removeEventListener("keydown", onKeydown));
 </script>
 
 <template>
@@ -22,12 +48,19 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 			<div class="gear-grid">
 				<article v-for="item in data.ranged" :key="item.id" class="gear-card">
 					<div class="gear-header">
-						<img
+						<button
 							v-if="getIcon(item.imgFile)"
-							:src="getIcon(item.imgFile)"
-							:alt="item.name"
-							class="gear-icon"
-						/>
+							type="button"
+							class="gear-icon-btn"
+							:aria-label="`View larger image of ${item.name}`"
+							@click="openLightbox(item)"
+						>
+							<img
+								:src="getIcon(item.imgFile)"
+								:alt="item.name"
+								class="gear-icon"
+							/>
+						</button>
 						<div class="gear-title-wrap">
 							<h3 class="gear-name">{{ item.name }}</h3>
 							<span v-if="item.specialization" class="gear-badge">
@@ -61,12 +94,19 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 			<div class="gear-grid">
 				<article v-for="item in data.melee" :key="item.id" class="gear-card">
 					<div class="gear-header">
-						<img
+						<button
 							v-if="getIcon(item.imgFile)"
-							:src="getIcon(item.imgFile)"
-							:alt="item.name"
-							class="gear-icon"
-						/>
+							type="button"
+							class="gear-icon-btn"
+							:aria-label="`View larger image of ${item.name}`"
+							@click="openLightbox(item)"
+						>
+							<img
+								:src="getIcon(item.imgFile)"
+								:alt="item.name"
+								class="gear-icon"
+							/>
+						</button>
 						<div class="gear-title-wrap">
 							<h3 class="gear-name">{{ item.name }}</h3>
 							<span v-if="item.specialization" class="gear-badge">
@@ -97,12 +137,19 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 			<div class="gear-grid">
 				<article v-for="item in data.armor" :key="item.id" class="gear-card">
 					<div class="gear-header">
-						<img
+						<button
 							v-if="getIcon(item.imgFile)"
-							:src="getIcon(item.imgFile)"
-							:alt="item.name"
-							class="gear-icon"
-						/>
+							type="button"
+							class="gear-icon-btn"
+							:aria-label="`View larger image of ${item.name}`"
+							@click="openLightbox(item)"
+						>
+							<img
+								:src="getIcon(item.imgFile)"
+								:alt="item.name"
+								class="gear-icon"
+							/>
+						</button>
 						<div class="gear-title-wrap">
 							<h3 class="gear-name">{{ item.name }}</h3>
 							<span class="gear-badge">{{ item.locations }}</span>
@@ -128,12 +175,19 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 			<div class="gear-grid gear-grid--wide">
 				<article v-for="item in data.generic" :key="item.id" class="gear-card">
 					<div class="gear-header">
-						<img
+						<button
 							v-if="getIcon(item.imgFile)"
-							:src="getIcon(item.imgFile)"
-							:alt="item.name"
-							class="gear-icon"
-						/>
+							type="button"
+							class="gear-icon-btn"
+							:aria-label="`View larger image of ${item.name}`"
+							@click="openLightbox(item)"
+						>
+							<img
+								:src="getIcon(item.imgFile)"
+								:alt="item.name"
+								class="gear-icon"
+							/>
+						</button>
 						<div class="gear-title-wrap">
 							<h3 class="gear-name">{{ item.name }}</h3>
 							<span class="gear-badge">{{ item.weightKg }}</span>
@@ -147,6 +201,37 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 				</article>
 			</div>
 		</section>
+
+		<Teleport to="body">
+			<div
+				v-if="lightbox"
+				class="gear-lightbox"
+				role="dialog"
+				aria-modal="true"
+				:aria-label="lightbox.name"
+				@click.self="closeLightbox"
+			>
+				<div class="gear-lightbox-content">
+					<button
+						type="button"
+						class="gear-lightbox-close"
+						aria-label="Close image preview"
+						@click="closeLightbox"
+					>
+						×
+					</button>
+					<img
+						:src="lightbox.src"
+						:alt="lightbox.name"
+						class="gear-lightbox-img"
+					/>
+					<div class="gear-lightbox-caption">
+						<strong>{{ lightbox.name }}</strong>
+						<span v-if="lightbox.subtitle">{{ lightbox.subtitle }}</span>
+					</div>
+				</div>
+			</div>
+		</Teleport>
 	</div>
 </template>
 
@@ -182,15 +267,33 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 	gap: 0.85rem;
 }
 
+.gear-icon-btn {
+	padding: 0;
+	border: none;
+	background: transparent;
+	cursor: zoom-in;
+	border-radius: 8px;
+	flex-shrink: 0;
+	display: block;
+	line-height: 0;
+}
+
 .gear-icon {
-	width: 56px;
-	height: 56px;
+	width: 80px;
+	height: 80px;
 	object-fit: cover;
 	border-radius: 8px;
 	border: 1px solid var(--vp-c-divider);
 	margin: 0 !important;
 	box-shadow: none !important;
-	flex-shrink: 0;
+	display: block;
+	transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.gear-icon-btn:hover .gear-icon,
+.gear-icon-btn:focus-visible .gear-icon {
+	transform: scale(1.05);
+	border-color: var(--vp-c-brand-1);
 }
 
 .gear-title-wrap {
@@ -264,5 +367,84 @@ const getIcon = (imgFile) => (imgFile ? iconsByName.get(imgFile) || null : null)
 .gear-desc :deep(p:last-child),
 .gear-desc :deep(ul:last-child) {
 	margin-bottom: 0;
+}
+</style>
+
+<style>
+.gear-lightbox {
+	position: fixed;
+	inset: 0;
+	z-index: 9999;
+	background: rgba(0, 0, 0, 0.82);
+	backdrop-filter: blur(4px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1.5rem;
+	cursor: zoom-out;
+}
+
+.gear-lightbox-content {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.75rem;
+	max-width: min(92vw, 720px);
+	cursor: default;
+}
+
+.gear-lightbox-img {
+	max-width: min(90vw, 680px);
+	max-height: 80vh;
+	width: auto;
+	height: auto;
+	object-fit: contain;
+	border-radius: 12px;
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+	background: #1f2329;
+}
+
+.gear-lightbox-caption {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	color: #f3f4f6;
+	font-size: 0.95rem;
+}
+
+.gear-lightbox-caption span {
+	font-size: 0.78rem;
+	font-family: var(--vp-font-family-mono);
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	padding: 0.15rem 0.5rem;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.12);
+	color: #d1d5db;
+}
+
+.gear-lightbox-close {
+	position: absolute;
+	top: -0.75rem;
+	right: -0.75rem;
+	width: 34px;
+	height: 34px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	background: #1f2329;
+	color: #f3f4f6;
+	font-size: 1.25rem;
+	line-height: 1;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.gear-lightbox-close:hover {
+	background: #2f3540;
 }
 </style>
