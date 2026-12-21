@@ -1,7 +1,7 @@
 {
 	"id": "usr-horizon",
 	"title": "USR Horizon",
-	"version": "1.9.2",
+	"version": "1.10.0",
 	"compatibility": {
 		"minimum": "14",
 		"verified": "14"
