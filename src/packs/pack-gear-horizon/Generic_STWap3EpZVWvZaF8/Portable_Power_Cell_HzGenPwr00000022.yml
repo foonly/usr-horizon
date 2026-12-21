@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Portable Power Cell
 type: item
 _id: HzGenPwr00000022
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Portable%20Power%20Cell.webp
 system:
   weight: 5
   description: >-

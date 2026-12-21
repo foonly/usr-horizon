@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Micro-Transponder
 type: item
 _id: HzGenTrk00000014
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Micro-Transponder.webp
 system:
   weight: 0.2
   description: >-

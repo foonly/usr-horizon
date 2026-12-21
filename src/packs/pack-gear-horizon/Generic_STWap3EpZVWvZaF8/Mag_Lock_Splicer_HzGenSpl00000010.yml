@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Mag-Lock Splicer
 type: item
 _id: HzGenSpl00000010
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Mag-Lock%20Splicer.webp
 system:
   weight: 2
   description: >-

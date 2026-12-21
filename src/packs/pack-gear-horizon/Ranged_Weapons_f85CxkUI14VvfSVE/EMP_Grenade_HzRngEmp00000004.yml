@@ -2,7 +2,7 @@ folder: f85CxkUI14VvfSVE
 name: EMP Grenade
 type: ranged
 _id: HzRngEmp00000004
-img: icons/svg/lightning.svg
+img: modules/usr-horizon/assets/EMP%20Grenade.webp
 system:
   weight: 1
   description: >-

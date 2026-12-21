@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Field Engineering Kit
 type: item
 _id: HzGenEng00000006
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Field%20Engineering%20Kit.webp
 system:
   weight: 12
   description: >-

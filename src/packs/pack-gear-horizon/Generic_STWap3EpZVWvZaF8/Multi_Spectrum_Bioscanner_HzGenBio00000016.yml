@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Multi-Spectrum Bioscanner
 type: item
 _id: HzGenBio00000016
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Multi-Spectrum%20Bioscanner.webp
 system:
   weight: 2
   description: >-

@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Emergency Pressure Tent
 type: item
 _id: HzGenTnt00000015
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Emergency%20Pressure%20Tent.webp
 system:
   weight: 14
   description: >-

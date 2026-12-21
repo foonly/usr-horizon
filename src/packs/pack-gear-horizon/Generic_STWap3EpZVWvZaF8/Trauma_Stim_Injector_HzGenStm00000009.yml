@@ -2,7 +2,7 @@ folder: STWap3EpZVWvZaF8
 name: Trauma Stim-Injector
 type: item
 _id: HzGenStm00000009
-img: icons/svg/item-bag.svg
+img: modules/usr-horizon/assets/Trauma%20Stim-Injector.webp
 system:
   weight: 1
   description: >-
