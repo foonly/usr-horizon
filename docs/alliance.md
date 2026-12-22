@@ -101,6 +101,8 @@ The unglamorous, rock-solid anvil of Alliance battle groups. Boxy, heavily compa
 
 ### Chimera-Class Command Cruiser _(Hyperion & Coeus Joint Program)_
 
+![Chimera-Class Command Cruiser](images/Chimera.webp)
+
 Constructed around versatile Hyperion hull frames outfitted with advanced sensor, communications, and weapons packages from Coeus Testing Range, the Chimera serves as the tactical nerve center of coalition task forces. Its sprawling, armored combat-information center is specifically engineered to fuse conflicting sensor feeds and tactical doctrines from wildly different member ships into a single coherent battle network. Carries six shuttles/interceptors and eight fighters.
 
 - Length: 305m
@@ -114,6 +116,8 @@ Constructed around versatile Hyperion hull frames outfitted with advanced sensor
 - E-War: Six high-power fleet-coordination jamming, spoofing, and decoy launchers.
 
 ### Caravan-Class Fleet Tender & Repair Ship _(Joint Command Charter)_
+
+![Caravan-Class Fleet Tender & Repair Ship](images/Caravan.webp)
 
 The unsung lifeline that makes Alliance fleet diversity possible. Built on standardized heavy-freighter frames and staffed by cross-trained engineers from across the pact, Caravan-class tenders trail coalition battle groups with mobile zero-G drydock gantries, multi-material 3D-sintering foundries for fabricating bespoke member-world spare parts on demand, bulk fusion-fuel bladders, and standardized AIS ammunition magazines. Lightly armed, losing a Caravan tender can paralyze a mixed Alliance squadron far more effectively than losing a destroyer.
 
