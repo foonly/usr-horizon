@@ -81,6 +81,8 @@ A sleek, high-acceleration interceptor and raider frigate prized along the conte
 
 ### Hammerhead-Class Line Destroyer *(Iapetus — Iapetus Orbital Foundries)*
 
+![Hammerhead-Class Line Destroyer](images/Hammerhead.webp)
+
 The unglamorous, rock-solid anvil of Alliance battle groups. Boxy, heavily compartmentalized, and deliberately engineered with accessible hull access panels for rapid battlefield patching, the Hammerhead absorbs punishment in the center of a formation while faster member ships maneuver on the flanks. Houses three utility shuttles and six fighters.
 
 - Length: 218m
