@@ -59,6 +59,8 @@ Commanded from **Federation Naval HQ** in Vega, the Federation Navy emphasizes s
 
 ### FCV-118 Talon-Class Corvette
 
+![FCV-118 Talon-Class Corvette](images/Talon.webp)
+
 Built around high-efficiency Harris Drives capable of full atmospheric operation, the Talon bridges the gap between orbital fleets and planetary battlefields. Fast, heavily armed for its size, and rugged enough to land on unimproved terrain, it serves as an orbital-drop escort, planetary strike gunship, and system-security patrol craft—seeing heavy daily action in counter-insurgency operations over Veritate.
 
 - Length: 58m

@@ -50,9 +50,11 @@ Unlike the uniform Federation Navy or the tightly centralized Imperial Fleet of 
 
 The classes below represent the most prominent ship designs contributed by major member yards to the Joint Command (`AFW`) registry.
 
-### Tharsis-Class Heavy Corvette *(Sol — Olympus Mons Shipyards)*
+### Tharsis-Class Heavy Corvette _(Sol — Olympus Mons Shipyards)_
 
-Built on Mars for dual service as an Alliance atmospheric-capable strike corvette and a long-endurance frontier scout beyond Vanguard. Rugged, over-engineered, and carrying oversized propellant reserves for extended sub-light burns, the Tharsis packs an unusually heavy nose gun for a corvette and handles brutal planetary conditions effortlessly.
+![Tharsis-Class Heavy Corvette](images/Tharsis.webp)
+
+Built on Mars for dual service as an Alliance atmospheric-capable strike corvette and a long-endurance frontier scout. Rugged, over-engineered, and carrying oversized propellant reserves for extended sub-light burns, the Tharsis packs an unusually heavy nose gun for a corvette and handles brutal planetary conditions effortlessly.
 
 - Length: 64m
 - Crew: 18
@@ -65,7 +67,9 @@ Built on Mars for dual service as an Alliance atmospheric-capable strike corvett
 - Close-In Defense: Four CIWS autocannon turrets suited for both void point defense and atmospheric close air support.
 - E-War: Two chaff, flare, and decoy launchers.
 
-### Manta-Class Fast Frigate *(Oceanus — Oceanus Marina)*
+### Manta-Class Fast Frigate _(Oceanus — Oceanus Marina)_
+
+![Manta-Class Fast Frigate](images/Manta.webp)
 
 A sleek, high-acceleration interceptor and raider frigate prized along the contested border near Veritate and Sinistra Minor. Sacrificing heavy armor for blistering Harris-drive thrust, thermal-baffling hull geometry, and oversized missile magazines, the Manta is designed to ambush Federation patrols, cripple key targets with coordinated salvos, and disengage before heavier destroyers can lock on. Carries two fast shuttles or four interceptors.
 
@@ -79,7 +83,7 @@ A sleek, high-acceleration interceptor and raider frigate prized along the conte
 - Close-In Defense: Six CIWS autocannon turrets.
 - E-War: Four advanced sensor-spoofing and decoy launchers.
 
-### Hammerhead-Class Line Destroyer *(Iapetus — Iapetus Orbital Foundries)*
+### Hammerhead-Class Line Destroyer _(Iapetus — Iapetus Orbital Foundries)_
 
 ![Hammerhead-Class Line Destroyer](images/Hammerhead.webp)
 
@@ -95,7 +99,7 @@ The unglamorous, rock-solid anvil of Alliance battle groups. Boxy, heavily compa
 - Close-In Defense: Twelve CIWS autocannon turrets distributed for 360-degree defense.
 - E-War: Two dedicated decoy launchers.
 
-### Chimera-Class Command Cruiser *(Hyperion & Coeus Joint Program)*
+### Chimera-Class Command Cruiser _(Hyperion & Coeus Joint Program)_
 
 Constructed around versatile Hyperion hull frames outfitted with advanced sensor, communications, and weapons packages from Coeus Testing Range, the Chimera serves as the tactical nerve center of coalition task forces. Its sprawling, armored combat-information center is specifically engineered to fuse conflicting sensor feeds and tactical doctrines from wildly different member ships into a single coherent battle network. Carries six shuttles/interceptors and eight fighters.
 
@@ -109,7 +113,7 @@ Constructed around versatile Hyperion hull frames outfitted with advanced sensor
 - Close-In Defense: Fourteen CIWS autocannon turrets.
 - E-War: Six high-power fleet-coordination jamming, spoofing, and decoy launchers.
 
-### Caravan-Class Fleet Tender & Repair Ship *(Joint Command Charter)*
+### Caravan-Class Fleet Tender & Repair Ship _(Joint Command Charter)_
 
 The unsung lifeline that makes Alliance fleet diversity possible. Built on standardized heavy-freighter frames and staffed by cross-trained engineers from across the pact, Caravan-class tenders trail coalition battle groups with mobile zero-G drydock gantries, multi-material 3D-sintering foundries for fabricating bespoke member-world spare parts on demand, bulk fusion-fuel bladders, and standardized AIS ammunition magazines. Lightly armed, losing a Caravan tender can paralyze a mixed Alliance squadron far more effectively than losing a destroyer.
 

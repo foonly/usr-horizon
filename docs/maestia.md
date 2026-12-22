@@ -54,6 +54,8 @@ Commanding only five systems, Maestia cannot match the Federation's sheer indust
 
 ### IMV-09 Halberd-Class Corvette
 
+![IMV-09 Halberd-Class Corvette](images/Halberd.webp)
+
 An atmospheric-capable Harris-drive guard and strike corvette serving as planetary defense interceptor, orbital-drop escort, and aristocratic courier escort. Heavier and better armored than the Federation's Talon-class, the Halberd sacrifices a fraction of agility for survivability and a heavier nose gun.
 
 - Length: 62m
@@ -63,8 +65,9 @@ An atmospheric-capable Harris-drive guard and strike corvette serving as planeta
 #### Armament
 
 - Railgun: One heavy nose-mounted railgun (90mm) capable of punching through armored dropships and hardened ground bunkers.
+- Strike Cannons: Two pairs of wing-mounted fixed heavy autocannons for high-speed atmospheric strafing and close air support.
 - Missile Systems: 6 armored anti-ship or ground-strike missiles, plus 20 nimble PD (point-defense) missile interceptors.
-- Close-In Defense: Two Corona-optic laser PD turrets and two CIWS autocannons.
+- Close-In Defense: Two Corona-optic laser PD turrets (dorsal and ventral) and two aft CIWS autocannons.
 - E-War: One decoy and countermeasure launcher.
 
 ### IMF-210 Centurion-Class Escort Frigate
