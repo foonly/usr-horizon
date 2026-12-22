@@ -69,9 +69,11 @@ For the Ombra, the fleet is not merely an arm of the state—it *is* the state. 
 
 ### PVL-12 Sicarius-Class Assault Corvette
 
-An atmospheric-capable Harris-drive pacification gunship and boarding cutter built to enforce orbital decrees down in the mud. Heavily belly-armored against surface anti-air fire, the Sicarius escorts orbital drops, hunts planetary insurgents on worlds like Lesath II, and clamps onto fleeing freighters in void operations.
+![PVL-12 Sicarius-Class Assault Corvette](images/Sicarius.webp)
 
-- Length: 60m
+An atmospheric-capable Harris-drive pacification gunship and boarding cutter built to enforce orbital decrees down in the mud. Built around a boxy, heavily belly-armored hull suspended between four tilting corner Harris-drive nacelles for violent braking and lateral hover-strafing, the Sicarius escorts orbital drops, hunts planetary insurgents on worlds like Lesath II, and clamps onto fleeing freighters with its ventral breaching claws in void operations.
+
+- Length: 35m
 - Crew: 16
 - Assault Clones: 24
 

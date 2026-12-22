@@ -52,6 +52,8 @@ The Ethife possess the largest total fleet of any faction in known space, though
 
 ### E-14 Weaver-Class Utility Tug & Cutter
 
+![E-14 Weaver-Class Utility Tug & Cutter](images/Weaver.webp)
+
 The ubiquitous zero-G workhorse seen in almost every civilized star system. Built around a compact reactor core, heavy grapple arms, and modular tool pylons, the Weaver hauls ore barges, repairs station hulls, performs deep-space salvage, and doubles as a nimble enclave security picket.
 
 - Length: 48m
