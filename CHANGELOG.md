@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.11.3 (2026-12-22)
+
+#### Documentation
+
+- alliance: add Chimera cruiser and Caravan tender illustrations (fca47b2)
+
 ### 1.11.2 (2026-12-22)
 
 #### Documentation
