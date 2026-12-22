@@ -1,5 +1,12 @@
 # Changelog
 
+### 1.11.1 (2026-12-22)
+
+#### Bug Fixes
+
+- assets: update weapon webp icons (bcc6e6c)
+- assets: update equipment webp icons (8f4c147)
+
 ## 1.11.0 (2026-12-21)
 
 #### Features
