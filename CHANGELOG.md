@@ -1,5 +1,13 @@
 # Changelog
 
+### 1.11.2 (2026-12-22)
+
+#### Documentation
+
+- ships: add Sicarius and Weaver ship illustrations (8154472)
+- ships: add Manta, Tharsis, Talon, and Halberd ship illustrations (c1c75a6)
+- alliance: add Hammerhead-class line destroyer illustration (d3273f9)
+
 ### 1.11.1 (2026-12-22)
 
 #### Bug Fixes
