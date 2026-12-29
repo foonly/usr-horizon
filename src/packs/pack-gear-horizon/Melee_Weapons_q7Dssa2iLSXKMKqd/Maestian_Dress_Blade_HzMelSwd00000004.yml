@@ -11,11 +11,11 @@ system:
     dueling weapon prized by Maestian nobility and naval officers.</p>
   formula: ''
   equipped: false
-  damage: 3
+  damage: 6
   specialization: swords
   lethality: serious
   quickness: 4
-  impact: 2
+  impact: 1
   defenseBonus: 2
   reach: 2
 effects: []

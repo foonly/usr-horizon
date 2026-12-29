@@ -12,7 +12,7 @@ system:
     considerable bulk.</p>
   formula: ''
   equipped: false
-  cover: 5
+  cover: 6
   impact: 5
   deflectDie: d4
   deflectBonus: 10

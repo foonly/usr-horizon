@@ -11,7 +11,7 @@ system:
     security teams, and frontier mercenaries.</p>
   formula: ''
   equipped: false
-  cover: 2
+  cover: 4
   impact: 4
   deflectDie: d8
   deflectBonus: 2

@@ -11,11 +11,11 @@ system:
     cutter and utility tool in zero-G.</p>
   formula: ''
   equipped: false
-  damage: 2
+  damage: 5
   specialization: knives
   lethality: moderate
-  quickness: 4
-  impact: 1
+  quickness: 5
+  impact: 0
   defenseBonus: 0
   reach: 0
 effects: []

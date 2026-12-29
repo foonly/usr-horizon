@@ -10,7 +10,7 @@ system:
     clothing.</p><p>Armor is difficult to spot from a distance.</p>
   formula: ''
   equipped: false
-  cover: 4
+  cover: 3
   impact: 1
   deflectDie: d4
   deflectBonus: 0

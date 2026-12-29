@@ -11,7 +11,7 @@ system:
     jolt without risking hull punctures or lethal escalation.</p>
   formula: ''
   equipped: false
-  damage: 2
+  damage: 8
   specialization: clubs
   lethality: stun
   quickness: 3

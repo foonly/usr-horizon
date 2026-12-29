@@ -12,7 +12,7 @@ system:
     heavy-fire environments.</p>
   formula: ''
   equipped: false
-  cover: 4
+  cover: 5
   impact: 4
   deflectDie: d4
   deflectBonus: 4

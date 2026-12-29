@@ -10,8 +10,8 @@ system:
     heavy.</p>
   formula: ''
   equipped: false
-  cover: 4
-  impact: 3
+  cover: 3
+  impact: 2
   deflectDie: d6
   deflectBonus: 0
   locations:
