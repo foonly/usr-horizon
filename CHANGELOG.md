@@ -1,5 +1,11 @@
 # Changelog
 
+### 1.11.4 (2026-12-29)
+
+#### Misc
+
+- balance(gear): rebalance melee weapon damage/quickness/impact and armor cover/impact (ccea7a1)
+
 ### 1.11.3 (2026-12-22)
 
 #### Documentation
